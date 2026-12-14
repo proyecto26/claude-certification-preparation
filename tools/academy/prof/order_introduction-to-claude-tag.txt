@@ -1,0 +1,13 @@
+/courses/introduction-to-claude-tag/tag-claude-and-see-what-happens
+/courses/introduction-to-claude-tag/claude-in-a-dm
+/courses/introduction-to-claude-tag/claude-in-a-public-channel
+/courses/introduction-to-claude-tag/claude-in-a-private-channel
+/courses/introduction-to-claude-tag/pick-the-right-place-for-the-work
+/courses/introduction-to-claude-tag/refine-claudes-learning-through-feedback
+/courses/introduction-to-claude-tag/proactivity-let-claude-reply-without-being-tagged
+/courses/introduction-to-claude-tag/put-recurring-work-on-a-schedule
+/courses/introduction-to-claude-tag/write-a-request-claude-can-work-with
+/courses/introduction-to-claude-tag/expand-what-claude-owns
+/courses/introduction-to-claude-tag/review-your-teams-habits
+/courses/introduction-to-claude-tag/course-quiz
+/courses/introduction-to-claude-tag/badge

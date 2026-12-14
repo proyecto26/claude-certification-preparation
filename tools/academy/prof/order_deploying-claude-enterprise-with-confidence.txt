@@ -1,0 +1,16 @@
+/courses/deploying-claude-enterprise-with-confidence/five-decisions-and-the-frame
+/courses/deploying-claude-enterprise-with-confidence/owners-and-intake
+/courses/deploying-claude-enterprise-with-confidence/prerequisites
+/courses/deploying-claude-enterprise-with-confidence/one-organization-or-many
+/courses/deploying-claude-enterprise-with-confidence/your-groups
+/courses/deploying-claude-enterprise-with-confidence/surfaces-each-group-gets
+/courses/deploying-claude-enterprise-with-confidence/connectors
+/courses/deploying-claude-enterprise-with-confidence/governing-customizations
+/courses/deploying-claude-enterprise-with-confidence/spend-caps
+/courses/deploying-claude-enterprise-with-confidence/managing-spend
+/courses/deploying-claude-enterprise-with-confidence/visibility-what-you-can-measure
+/courses/deploying-claude-enterprise-with-confidence/adoption-signals
+/courses/deploying-claude-enterprise-with-confidence/how-the-decisions-connect
+/courses/deploying-claude-enterprise-with-confidence/when-a-new-product-arrives
+/courses/deploying-claude-enterprise-with-confidence/certificate-quiz
+/courses/deploying-claude-enterprise-with-confidence/badge

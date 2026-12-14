@@ -1,0 +1,16 @@
+/courses/introduction-to-claude-cowork/what-is-cowork
+/courses/introduction-to-claude-cowork/getting-set-up
+/courses/introduction-to-claude-cowork/scheduled-tasks
+/courses/introduction-to-claude-cowork/the-task-loop
+/courses/introduction-to-claude-cowork/research-analysis-at-scale
+/courses/introduction-to-claude-cowork/giving-cowork-context
+/courses/introduction-to-claude-cowork/file-document-tasks
+/courses/introduction-to-claude-cowork/plugins-cowork-as-a-specialist
+/courses/introduction-to-claude-cowork/claude-in-chrome
+/courses/introduction-to-claude-cowork/claude-for-microsoft-365
+/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model
+/courses/introduction-to-claude-cowork/validating-skills-for-plugins
+/courses/introduction-to-claude-cowork/share-what-you-build-with-your-team
+/courses/introduction-to-claude-cowork/troubleshooting-next-steps
+/courses/introduction-to-claude-cowork/quiz-on-claude-cowork
+/courses/introduction-to-claude-cowork/badge

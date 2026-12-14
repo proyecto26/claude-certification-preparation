@@ -1,0 +1,15 @@
+/courses/ai-native-sdlc-playbook/introduction
+/courses/ai-native-sdlc-playbook/capture-intent
+/courses/ai-native-sdlc-playbook/requirements-and-design
+/courses/ai-native-sdlc-playbook/plan-mode
+/courses/ai-native-sdlc-playbook/claude-md
+/courses/ai-native-sdlc-playbook/skills-as-institutional-knowledge
+/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents
+/courses/ai-native-sdlc-playbook/give-claude-a-feedback-loop
+/courses/ai-native-sdlc-playbook/continuous-evals-in-ci
+/courses/ai-native-sdlc-playbook/ai-in-the-pr-review-loop
+/courses/ai-native-sdlc-playbook/hooks-as-approval-gates
+/courses/ai-native-sdlc-playbook/ci-cd-integration-and-deployment
+/courses/ai-native-sdlc-playbook/closing-the-loop-on-metrics
+/courses/ai-native-sdlc-playbook/closing-thoughts-and-resources
+/courses/ai-native-sdlc-playbook/complete

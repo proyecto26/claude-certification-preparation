@@ -1,0 +1,16 @@
+{
+ "ai-native-sdlc-playbook/01-introduction": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/02-capture-intent": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/03-requirements-and-design": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/04-plan-mode": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/05-claude-md": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/06-skills-as-institutional-knowledge": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/07-parallel-sessions-and-subagents": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/08-give-claude-a-feedback-loop": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/09-continuous-evals-in-ci": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/10-ai-in-the-pr-review-loop": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/11-hooks-as-approval-gates": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/12-ci-cd-integration-and-deployment": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/13-closing-the-loop-on-metrics": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract",
+ "ai-native-sdlc-playbook/14-closing-thoughts-and-resources": "checked live on 2026-12-10: no hidden widget states; only icon-only Copy code buttons, a Copy prompt button and READ MORE code expanders whose code is already in the page extract"
+}

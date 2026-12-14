@@ -1,0 +1,7 @@
+/courses/building-effective-human-agent-teams/why-multiplayer-ai-matters
+/courses/building-effective-human-agent-teams/how-multiplayer-agents-differ
+/courses/building-effective-human-agent-teams/what-a-strong-team-looks-like
+/courses/building-effective-human-agent-teams/organizational-checklist
+/courses/building-effective-human-agent-teams/practical-ways-to-get-started
+/courses/building-effective-human-agent-teams/course-quiz
+/courses/building-effective-human-agent-teams/badge

@@ -1,0 +1,5 @@
+/courses/introduction-to-subagents/what-are-subagents
+/courses/introduction-to-subagents/creating-a-subagent
+/courses/introduction-to-subagents/designing-effective-subagents
+/courses/introduction-to-subagents/using-subagents-effectively
+/courses/introduction-to-subagents/complete

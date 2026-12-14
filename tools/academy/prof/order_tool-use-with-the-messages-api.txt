@@ -1,0 +1,11 @@
+/courses/tool-use-with-the-messages-api/creating-tools-that-claude-picks
+/courses/tool-use-with-the-messages-api/strict-tool-use
+/courses/tool-use-with-the-messages-api/parallel-tool-calling
+/courses/tool-use-with-the-messages-api/streaming-tool-calls
+/courses/tool-use-with-the-messages-api/code-execution
+/courses/tool-use-with-the-messages-api/web-search
+/courses/tool-use-with-the-messages-api/computer-use
+/courses/tool-use-with-the-messages-api/cut-the-cost-of-tool-heavy-workflows
+/courses/tool-use-with-the-messages-api/course-quiz
+/courses/tool-use-with-the-messages-api/next-steps
+/courses/tool-use-with-the-messages-api/badge
