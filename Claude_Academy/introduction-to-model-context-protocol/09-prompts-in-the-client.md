@@ -229,8 +229,8 @@ That's all we have to do for our client. So now we can test this out inside of t
 
 ```text
 n/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/
-Applications/iTerm.app/Contents/Resources/utilities:/Users/sgrider/.orbstack
-/bin","SHELL":"/bin/zsh","TERM":"xterm-256color","USER":"sgrider"}'
+Applications/iTerm.app/Contents/Resources/utilities:/Users/[user]/.orbstack
+/bin","SHELL":"/bin/zsh","TERM":"xterm-256color","USER":"[user]"}'
 }
 Stdio transport: command=/opt/homebrew/bin/uv, args=run,--with,mcp,mcp,run,m
 cp_server.py

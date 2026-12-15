@@ -18,8 +18,8 @@ Subagents are specialized assistants that Claude Code can delegate tasks to. Eac
 
   Explore(Find refund handling code)
   ⎿ > Search the codebase to find all locations where refunds are handled
-     Waiting…d /Users/lewismenelaws/fastapi-project -type f -name "*.py"
-     /Users/lewismenelaws/fastapi-project/app/routers/auth.py
+     Waiting…d /Users/[user]/fastapi-project -type f -name "*.py"
+     /Users/[user]/fastapi-project/app/routers/auth.py
 
 ✻ Pouncing… (esc to interrupt)
 

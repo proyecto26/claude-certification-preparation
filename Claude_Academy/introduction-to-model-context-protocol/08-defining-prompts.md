@@ -679,8 +679,8 @@ Let's, this time around, maybe we'll put in a document ID of, how about outlook.
 in:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin
 :/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/ru
 n/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/
-Applications/iTerm.app/Contents/Resources/utilities:/Users/sgrider/.orbstack
-/bin","SHELL":"/bin/zsh","TERM":"xterm-256color","USER":"sgrider"}'
+Applications/iTerm.app/Contents/Resources/utilities:/Users/[user]/.orbstack
+/bin","SHELL":"/bin/zsh","TERM":"xterm-256color","USER":"[user]"}'
 }
 Stdio transport: command=/opt/homebrew/bin/uv, args=run,--with,mcp,mcp,run,m
 cp_server.py

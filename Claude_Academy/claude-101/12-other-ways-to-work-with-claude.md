@@ -317,7 +317,7 @@ Tagging in Claude has changed how I work and how our team's at Anthropic work. J
 
 ### Claude Design
 
-Claude Design turns ideas into working interfaces. Describe what you want in plain language — or start from a sketch or screenshot — and Claude builds an interactive prototype as an artifact you can edit directly, share with your team, or hand to Claude Code to build. It works inside any conversation with Claude and in the Artifacts tab, and it's also available as a dedicated space at claude.ai/design.
+Claude Design turns ideas into working interfaces. Describe what you want in plain language — or start from a sketch or screenshot — and Claude builds an interactive prototype as an artifact you can edit directly, share with your team, or hand to Claude Code to build. It works inside any conversation with Claude and in the Artifacts tab.
 
 **When to use Claude Design:**
 
@@ -326,7 +326,7 @@ Claude Design turns ideas into working interfaces. Describe what you want in pla
 - You need to iterate on layout, copy, or interactions without editing markup — on the canvas, with a comment, or by asking (the "Creating with artifacts" lesson covers the mechanics)
 - You want a prototype that uses your team's design system, so what you hand off matches what engineering will build
 
-> **Availability:** Claude Design inside your conversations is available on every plan, including Free. On Team an admin can turn it off, and on Enterprise an admin manages it in Organization settings > Artifacts. The standalone claude.ai/design space has its own separate settings. The "Creating with artifacts" lesson covers how it fits alongside Claude Slides and Claude Docs.
+> **Availability:** Claude Design inside your conversations is available on every plan, including Free. On Team an admin can turn it off, and on Enterprise an admin manages it in Organization settings > Artifacts. The "Creating with artifacts" lesson covers how it fits alongside Claude Slides and Claude Docs.
 
 ### Claude for Excel
 
@@ -1334,7 +1334,7 @@ Each of these tools extends Claude's capabilities into the specific environments
 | Claude Code | Software development, codebase navigation, git workflows | Terminal/command line, IDE, or your browser |
 | Claude Cowork | Complex, multi-step tasks: research briefs, document creation, file organization, data analysis | Desktop (plus web and mobile — on Pro, Max, Ultra, and Team plans, in beta on Team, and on Enterprise plans where an Owner has enabled it) |
 | Claude Tag | Team collaboration, meeting prep, quick answers in context | Slack workspace |
-| Claude Design | UI prototypes, design exploration, design-system-aware mockups | Any conversation with Claude, plus claude.ai/design |
+| Claude Design | UI prototypes, design exploration, design-system-aware mockups | Any conversation with Claude |
 | Claude for Microsoft 365 | Editing in place and carrying context across documents | Excel, PowerPoint, Word, and Outlook sidebars |
 | Claude in Chrome | Web research, email management, browser automation | Chrome browser sidebar |
 

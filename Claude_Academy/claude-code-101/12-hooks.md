@@ -69,25 +69,25 @@ Use cases could include auto-formatting after file edits, logging all executed c
 
 ```
 1   {"timestamp":"2026-03-24T15:34:13Z","command":"grep -i \"mcp__claude-in-chrome\\|screenshot\\|navigate\\|
-    read_console\" \"C:\\Users\\lewis\\.
-    claude\\projects\\C--Users-lewis-scripter\\d917fb29-2eac-4e67-8a40-e34fc069e685.jsonl\" | head -20\n"}
-2   {"timestamp":"2026-03-24T16:09:56Z","command":"mkdir -p C:/Users/lewis/scripter/.claude/hooks\n"}
+    read_console\" \"C:\\Users\\[user]\\.
+    claude\\projects\\C--Users-[user]-scripter\\d917fb29-2eac-4e67-8a40-e34fc069e685.jsonl\" | head -20\n"}
+2   {"timestamp":"2026-03-24T16:09:56Z","command":"mkdir -p C:/Users/[user]/scripter/.claude/hooks\n"}
 3   {"timestamp":"2026-03-24T16:10:58Z","command":"grep -E \"mcp__claude-in-chrome\\|\\.tsx\\|\\.css\\|Edit\\|Write\"
-    \"C:\\Users\\lewis\\.claude\\projects\\C--Users-lewis-scripter\\d917fb29-2eac-4e67-8a40-e34fc069e685.
+    \"C:\\Users\\[user]\\.claude\\projects\\C--Users-[user]-scripter\\d917fb29-2eac-4e67-8a40-e34fc069e685.
     jsonl\" | head -50\n"}
 4   {"timestamp":"2026-03-24T16:11:03Z","command":"grep -o \"mcp__claude-in-chrome__[a-z_]*\"
-    \"C:\\Users\\lewis\\.claude\\projects\\C--Users-lewis-scripter\\d917fb29-2eac-4e67-8a40-e34fc069e685.
+    \"C:\\Users\\[user]\\.claude\\projects\\C--Users-[user]-scripter\\d917fb29-2eac-4e67-8a40-e34fc069e685.
     jsonl\" | sort | uniq -c\n"}
-5   {"timestamp":"2026-03-24T16:22:14Z","command":"find /c/Users/lewis/scripter/src/components/ui -type f
+5   {"timestamp":"2026-03-24T16:22:14Z","command":"find /c/Users/[user]/scripter/src/components/ui -type f
     -name \"*.tsx\" -o -name \"*.ts\" | head -20\n"}
-6   {"timestamp":"2026-03-24T16:22:31Z","command":"find /c/Users/lewis/scripter/src/components/ui -name \"*.
+6   {"timestamp":"2026-03-24T16:22:31Z","command":"find /c/Users/[user]/scripter/src/components/ui -name \"*.
     tsx\" | wc -l\n"}
-7   {"timestamp":"2026-03-24T16:22:33Z","command":"ls -la /c/Users/lewis/scripter/src/components/ui/ | grep -E
+7   {"timestamp":"2026-03-24T16:22:33Z","command":"ls -la /c/Users/[user]/scripter/src/components/ui/ | grep -E
     \"combobox|combo|autocomplete|search\" || echo \"No combobox/autocomplete components found\"\n"}
 8   {"timestamp":"2026-03-24T16:25:33Z","command":"npx tsc --noEmit 2>&1 | head -20\n"}
-9   {"timestamp":"2026-03-24T16:25:55Z","command":"ls -la \"C:\\Users\\lewis\\scripter\\.claude\\hooks\\\"\n"}
+9   {"timestamp":"2026-03-24T16:25:55Z","command":"ls -la \"C:\\Users\\[user]\\scripter\\.claude\\hooks\\\"\n"}
 10  {"timestamp":"2026-03-24T16:26:25Z","command":"grep -i \"\\.tsx\\|\\.css\\|component\\|
-    mcp__claude-in-chrome\" \"C:\\Users\\lewis\\.
+    mcp__claude-in-chrome\" \"C:\\Users\\[user]\\.
 ```
 
 Hooks are configured in your settings.json file.
@@ -247,7 +247,7 @@ Use post-tool use for auto-formatting and logging. Use pre-tool use to block dan
 *(on screen at 02:52: terminal, typing /h; right edge cut off)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  12:14  claude
+[user]  …\scripter  master !?  v24.5.0  12:14  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter

@@ -196,7 +196,7 @@ Manage marketplaces
     51 available • 5 installed • Updated 2/4/2026
 
   • lewis-claude-plugins
-    C:\Users\lewis\lewis-demo-marketplace
+    C:\Users\[user]\lewis-demo-marketplace
     1 available • 1 installed • Updated 2/4/2026
 
 Enter to select · u to update · r to remove · Esc to go back
@@ -207,7 +207,7 @@ Enter to select · u to update · r to remove · Esc to go back
 
 ```text
 lewis-claude-plugins
-C:\Users\lewis\lewis-demo-marketplace
+C:\Users\[user]\lewis-demo-marketplace
 
 1 available plugin
 
@@ -349,7 +349,7 @@ This is best if your skills have functionality that isn't too project-specific a
 *(on screen at 01:24: the same terminal window, `/plugin` typed; one second later the plugin browser opens)*
 
 ```text
-lewis  …\fastapi-project  profile-change !  [clock]  claude
+[user]  …\fastapi-project  profile-change !  [clock]  claude
 
 Claude Code v2.1.31
 Opus 4.5 · Claude Max
@@ -388,7 +388,7 @@ type to search · Space to toggle · Enter to details · Esc to back
 Administrators can deploy skills organization-wide through managed settings.
 
 <!-- diagram from video at 01:33 -->
-*(on screen at 01:33: VS Code, tab "managed-settings.json" (unsaved), breadcrumb "C: > Users > lewis > managed-settings.json > ..."; a new key is being typed on line 24)*
+*(on screen at 01:33: VS Code, tab "managed-settings.json" (unsaved), breadcrumb "C: > Users > [user] > managed-settings.json > ..."; a new key is being typed on line 24)*
 
 ```
 "permissions": {
@@ -621,7 +621,7 @@ When you delegate to the subagent, it has both skills loaded and applies them to
 *(on screen at 02:52: a Claude Code terminal; the prompt line shows the user, the folder, the branch and a clock)*
 
 ```text
-lewis  …\fastapi-project  profile-change ✗!?  [clock]  claude
+[user]  …\fastapi-project  profile-change ✗!?  [clock]  claude
 
 Claude Code v2.1.31
 Opus 4.5 · Claude Max
@@ -643,7 +643,7 @@ Now, this pattern works really well when you want isolated task delegation with 
 *(on screen at 03:05: a terminal window (tab "Frontend Code Review"); the last line of the agent call is cut off at the right edge)*
 
 ```text
-lewis  …\fastapi-project  profile-change ✗!?  [clock]  claude
+[user]  …\fastapi-project  profile-change ✗!?  [clock]  claude
 
 Claude Code v2.1.31
 Opus 4.5 · Claude Max

@@ -357,7 +357,7 @@ So at this point, everything should essentially work because the rest of the wor
 *(on screen at 03:49: the terminal still shows the Inspector's server log)*
 
 ```text
-/bin","SHELL":"/bin/zsh","TERM":"xterm-256color","USER":"sgrider"}'
+/bin","SHELL":"/bin/zsh","TERM":"xterm-256color","USER":"[user]"}'
 }
 Stdio transport: command=/opt/homebrew/bin/uv, args=run,--with,mcp,mcp,run,mcp_server.py
 Spawned stdio transport

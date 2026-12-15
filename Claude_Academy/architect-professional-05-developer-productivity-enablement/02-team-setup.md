@@ -61,6 +61,8 @@ Try it now. For each scenario below, choose how the team should receive the reus
 
 **A** A compliance-review procedure every department must run identically, that must be centrally updatable and roll-back-able.
 
+*(dropdown; placeholder: "Select mechanism...")*
+
 - Org-provisioned Skill (Organization settings › Skills)
 - Claude Code project Skill
 - Plugin distributed org-wide (or to all relevant groups)
@@ -69,6 +71,8 @@ Try it now. For each scenario below, choose how the team should receive the reus
 *(correct mechanism: Plugin distributed org-wide (or to all relevant groups))*
 
 **B** A capability that genuinely should be available to every member, with no need for versioning or rollback.
+
+*(dropdown; placeholder: "Select mechanism...")*
 
 - API Skill (Messages API container)
 - Org-provisioned Skill (Organization settings › Skills)
@@ -79,6 +83,8 @@ Try it now. For each scenario below, choose how the team should receive the reus
 
 **C** A coding convention and tool set the engineering team should share on every project.
 
+*(dropdown; placeholder: "Select mechanism...")*
+
 - Claude Code project Skill
 - API Skill (Messages API container)
 - Org-provisioned Skill
@@ -87,6 +93,8 @@ Try it now. For each scenario below, choose how the team should receive the reus
 *(correct mechanism: Claude Code project Skill)*
 
 **D** A reusable capability several of the partner's own products must call programmatically.
+
+*(dropdown; placeholder: "Select mechanism...")*
 
 - Plugin distributed org-wide
 - Claude Code project Skill

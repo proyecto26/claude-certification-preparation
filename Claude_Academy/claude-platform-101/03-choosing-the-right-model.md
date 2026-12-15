@@ -449,26 +449,25 @@ Run an evaluation from Haiku upward, and you'll land on the cheapest model that 
 
 Anthropic currently offers four model tiers, and you choose between them with the `model` parameter in your API call. The [models overview](https://platform.claude.com/docs/en/models/overview) lists the current model and ID for each tier.
 
-> **Update:** The video and the three-card tier graphic below both leave out Claude Fable. The video and
-> terminal screenshot in this lesson were recorded with earlier models (Claude
-> Opus 4.7 and Claude Sonnet 4.6). Your latency and token numbers will differ.
+> **Update:** The video and terminal screenshot in this lesson were recorded with earlier models (Claude
+> Opus 4.7 and Claude Sonnet 4.6), so your latency and token numbers will differ. The video
+> also leaves out Claude Fable. Where the video and this page differ on which model to use,
+> follow the page.
 
 - **Claude Fable** is the tier above Opus, built for your toughest challenges. It comes at a higher cost than Opus, so reserve it for work where that extra capability is worth paying for.
-- **Claude Opus** is the most capable of the three core model families, but also the slowest and highest cost of the three. Use it for deep reasoning, complex analysis, multi-step coding, and nuanced writing.
+- **Claude Opus** is the most capable of the three core model families, but also the slowest and highest cost of the three. Start with it for most coding, and use it for deep reasoning, complex analysis, and nuanced writing.
 - **Claude Haiku** is the fastest and lowest cost, optimized for speed and cost efficiency rather than maximum intelligence. Use it for high-volume, low-complexity work like classification, extraction, and routing.
-- **Claude Sonnet** sits in the sweet spot: a balanced combination of intelligence, speed, and cost that works well for most production work.
-
-![Three cards comparing three of the four Claude model tiers: Haiku (fastest, lowest cost, for classification and routing), Sonnet (capable and fast, for most production work), and Opus (labeled most intelligent and highest cost, for deep reasoning and complex analysis). The fourth tier, Claude Fable, sits above Opus in capability and cost and is not shown.](images/ee696666d9ca.png)
+- **Claude Sonnet** offers a balanced combination of intelligence, speed, and cost that suits well-scoped tasks.
 
 ### Start with a simple evaluation
 
 Before you write production code, set up a simple **evaluation** : a set of example inputs that you run through each model and score against what good output means for your use case. You don't need anything fancy — 20 or 30 representative examples from your actual workload is enough to start.
 
-Then work your way up the tiers:
+Opus is the starting point for most coding. For a task your app runs many times, find the lowest-cost model that's good enough by working your way up the tiers:
 
 1. Run your examples through **Haiku** first. If the quality holds, you're done — and you just saved a lot of money.
 2. If it doesn't, step up to **Sonnet** .
-3. Only reach for **Opus** when the task needs it.
+3. If Sonnet falls short, use **Opus**.
 
 ### Comparing the tiers side by side
 
@@ -525,8 +524,8 @@ One queue, three models, picked per task.
 
 ### Recap
 
-- Anthropic offers four model tiers: **Fable** for the highest available capability, **Opus** for hard problems, **Sonnet** for daily work, and **Haiku** for volume.
+- Anthropic offers four model tiers: **Fable** for the highest available capability, **Opus** for most coding and other complex work, **Sonnet** for well-scoped tasks, and **Haiku** for volume.
 - Set up a simple evaluation — 20 or 30 representative examples from your real workload — before writing production code.
-- Run the eval from Haiku upward and stop at the cheapest model whose output you'd actually ship.
+- To keep costs down, run the eval from Haiku upward and stop at the cheapest model whose output you'd ship.
 - `response.usage` reports input and output tokens, which is what your bill is based on.
 - In production, route different tasks to different models inside the same endpoint instead of picking one model for everything.

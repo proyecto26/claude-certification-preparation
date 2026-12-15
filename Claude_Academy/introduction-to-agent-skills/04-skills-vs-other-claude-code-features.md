@@ -501,7 +501,7 @@ Claude may use instructions, code, or files from this Skill.
 
 Do you want to proceed?
 ❯ 1. Yes
-  2. Yes, and don't ask again for codebase-onboarding in C:\Users\lewis\fastapi-project
+  2. Yes, and don't ask again for codebase-onboarding in C:\Users\[user]\fastapi-project
   3. No
 
 Esc to cancel · Tab to amend

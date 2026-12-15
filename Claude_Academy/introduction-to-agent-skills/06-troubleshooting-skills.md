@@ -61,7 +61,7 @@ Bash command
 Do you want to proceed?
 ❯ 1. Yes
   2. Yes, and don't ask again for gh pr list commands in
-     /Users/lewismenelaws/fastapi-project
+     /Users/[user]/fastapi-project
   3. No
 
 Esc to cancel · Tab to amend · ctrl+e to explain
@@ -133,11 +133,11 @@ Depending on your operating system, installation steps will differ, but we recom
 *(on screen at 00:33: a "Windows PowerShell" window installing the validator)*
 
 ```text
-lewis  …\agentskills\skills-ref  main  [clock]  uv sync
+[user]  …\agentskills\skills-ref  main  [clock]  uv sync
 Using CPython 3.13.3
 Creating virtual environment at: .venv
 Resolved 12 packages in 14ms
-      Built skills-ref @ file:///C:/Users/lewis/agentskills/skills-ref
+      Built skills-ref @ file:///C:/Users/[user]/agentskills/skills-ref
 Prepared 4 packages in 1.61s
 ```
 
@@ -145,15 +145,15 @@ Once installed, either navigate to your skill directory or run this command from
 
 <!-- diagram from video at 00:36 -->
 ```text
-skills-ref validate C:\Users\lewis\fastapi-project\.claude\skills\
+skills-ref validate C:\Users\[user]\fastapi-project\.claude\skills\
 ```
 
 <!-- on-screen at 00:39 -->
 *(on screen at 00:39: the command completed and run)*
 
 ```text
-lewis  …\agentskills\skills-ref  main  [clock]  skills-ref validate C:\Users\lewis\fastapi-project\.claude\skills\codebase-onboarding\
-Valid skill: C:\Users\lewis\fastapi-project\.claude\skills\codebase-onboarding
+[user]  …\agentskills\skills-ref  main  [clock]  skills-ref validate C:\Users\[user]\fastapi-project\.claude\skills\codebase-onboarding\
+Valid skill: C:\Users\[user]\fastapi-project\.claude\skills\codebase-onboarding
 ```
 
 <!-- visual at 00:40, 00:42 skipped: section card "Skills aren't triggering" -->
@@ -278,20 +278,20 @@ The file name must be exactly SKILL.md, all caps on the skill, lowercase md. Jus
 *(on screen at 01:40: a "Windows PowerShell" window; "claude" is typed on the last line, and " --deb" follows by 01:42)*
 
 ```text
-lewis  …\agentskills\skills-ref  main  [clock]  cd
-lewis  …\agentskills\skills-ref  main  [clock]  cd ~
-lewis  ~  [clock]  cd .\fastapi\
-lewis  …\fastapi  master  [clock]  ^C
-lewis  …\fastapi  master  [clock]  cd ..
-lewis  ~  [clock]  cd .\fastapi-project\
-lewis  …\fastapi-project  profile-change ✗!?  [clock]  claude --deb
+[user]  …\agentskills\skills-ref  main  [clock]  cd
+[user]  …\agentskills\skills-ref  main  [clock]  cd ~
+[user]  ~  [clock]  cd .\fastapi\
+[user]  …\fastapi  master  [clock]  ^C
+[user]  …\fastapi  master  [clock]  cd ..
+[user]  ~  [clock]  cd .\fastapi-project\
+[user]  …\fastapi-project  profile-change ✗!?  [clock]  claude --deb
 ```
 
 <!-- on-screen at 01:45 -->
 *(on screen at 01:45: Claude Code started in debug mode; the log file name is left out)*
 
 ```text
-lewis  …\fastapi-project  profile-change ✗!?  [clock]  claude --debug
+[user]  …\fastapi-project  profile-change ✗!?  [clock]  claude --debug
 
 Claude Code v2.1.42
 Opus 4.6 · Claude Max
@@ -299,7 +299,7 @@ Opus 4.6 · Claude Max
 Opus 4.6 is here · $50 free extra usage · Try fast mode or use it when you hit a limit /extra-usage to enable
 
 Debug mode enabled
-Logging to: C:\Users\lewis\.claude\debug\….txt
+Logging to: C:\Users\[user]\.claude\debug\….txt
 
 ❯ Try "how do I log an error?"
   ? for shortcuts                                              In SKILL.md
@@ -376,14 +376,14 @@ rm ~/.claude/plug
 *(on screen at 02:40: the command run and confirmed)*
 
 ```text
-lewis  …\fastapi-project  profile-change ✗!?  [clock]  rm ~/.claude/plugins/cache
+[user]  …\fastapi-project  profile-change ✗!?  [clock]  rm ~/.claude/plugins/cache
 
 Confirm
-The item at C:\Users\lewis\.claude\plugins\cache has children and the Recurse parameter was not specified. If you continue, all children will be removed
+The item at C:\Users\[user]\.claude\plugins\cache has children and the Recurse parameter was not specified. If you continue, all children will be removed
 with the item. Are you sure you want to continue?
 [Y] Yes  [A] Yes to All  [N] No  [L] No to All  [S] Suspend  [?] Help (default is "Y"): A
 
-lewis  …\fastapi-project  profile-change ✗!?  [clock]
+[user]  …\fastapi-project  profile-change ✗!?  [clock]
 ```
 
 Restart Claude Code and reinstall.
@@ -392,14 +392,14 @@ Restart Claude Code and reinstall.
 *(on screen at 02:41: the screen is cleared and a new command is being typed)*
 
 ```text
-lewis  …\fastapi-project  profile-change ✗!?  [clock]  cl
+[user]  …\fastapi-project  profile-change ✗!?  [clock]  cl
 ```
 
 If skills still don't appear, the plugin structure just might be wrong. This is when the validator tool makes sense.
 
 <!-- diagram from video at 02:46 -->
 ```text
-skills-ref validate C:\Users\lewis\fastapi-project\.claude\skills\
+skills-ref validate C:\Users\[user]\fastapi-project\.claude\skills\
 ```
 
 <!-- visual at 02:48, 02:51 skipped: section card "Runtime errors" -->
@@ -419,7 +419,7 @@ Scripts need execute permission.
 *(on screen at 02:59: a "Windows PowerShell" window; the command is typed out by 03:03)*
 
 ```text
-lewis  …\skills\codebase-onboarding\scripts  profile-change ✗!?  [clock]  chmod +x .\check-setup.py
+[user]  …\skills\codebase-onboarding\scripts  profile-change ✗!?  [clock]  chmod +x .\check-setup.py
 ```
 
 Use forward slashes everywhere, even on Windows.

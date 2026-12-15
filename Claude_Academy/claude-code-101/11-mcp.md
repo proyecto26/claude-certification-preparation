@@ -35,9 +35,9 @@ When you ask a question, Claude will automatically understand when it should use
 *(on screen at 00:16: terminal, zoomed in, top line cut off)*
 
 ```
-File modified: C:\Users\lewis\scripter\.mcp.json
+File modified: C:\Users\[user]\scripter\.mcp.json
 
-lewis  …\scripter  master !?  v24.5.0  09:54  claude
+[user]  …\scripter  master !?  v24.5.0  09:54  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -179,7 +179,7 @@ If you want to get up-to-date documentation of a dependency that you're working 
 *(on screen at 01:04: terminal)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  10:00  claude
+[user]  …\scripter  master !?  v24.5.0  10:00  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -220,7 +220,7 @@ You can add MCP servers with the Claude MCP add command. There are two main type
 *(on screen at 01:17: Windows PowerShell; the command is typed in)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  09:51  claude mcp add --transport http linear-server https://mcp.
+[user]  …\scripter  master !?  v24.5.0  09:51  claude mcp add --transport http linear-server https://mcp.
 linear.app/mcp
 ```
 
@@ -230,8 +230,8 @@ STDIO servers are for local processes that run on your machine.
 *(on screen at 01:32: terminal)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  10:17  claude mcp add --transport stdio dev-utils -- python C:/Us
-ers/lewis/mcp-server/server.py
+[user]  …\scripter  master !?  v24.5.0  10:17  claude mcp add --transport stdio dev-utils -- python C:/Us
+ers/[user]/mcp-server/server.py
 ```
 
 You can manage your servers with the /mcp inside a Claude Code session to see what's connected, the status, and disable servers that you don't want to use.
@@ -240,7 +240,7 @@ You can manage your servers with the /mcp inside a Claude Code session to see wh
 *(on screen at 01:35: Claude Code started in the C:\WINDOWS\system32\cmd. tab, "/m,c" being typed)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  09:52  claude
+[user]  …\scripter  master !?  v24.5.0  09:52  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -253,7 +253,7 @@ lewis  …\scripter  master !?  v24.5.0  09:52  claude
 *(on screen at 01:36, 01:39: the /mcp panel)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  09:52  claude
+[user]  …\scripter  master !?  v24.5.0  09:52  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -263,7 +263,7 @@ lewis  …\scripter  master !?  v24.5.0  09:52  claude
   Manage MCP servers
   4 servers
 
-    Local MCPs (C:\Users\lewis\.claude.json [project: C:\Users\lewis\scripter])
+    Local MCPs (C:\Users\[user]\.claude.json [project: C:\Users\[user]\scripter])
   ❯ linear-server · △ needs authentication
 
     Built-in MCPs (always available)
@@ -335,12 +335,12 @@ Would you like me to fix any or all of these?
 *(on screen at 02:16: terminal)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  10:17  claude mcp add --transport stdio dev-utils -- python C:/Us
-ers/lewis/mcp-server/server.py
-Added stdio MCP server dev-utils with command: python C:/Users/lewis/mcp-server/server.py to local config
-File modified: C:\Users\lewis\.claude.json [project: C:\Users\lewis\scripter]
+[user]  …\scripter  master !?  v24.5.0  10:17  claude mcp add --transport stdio dev-utils -- python C:/Us
+ers/[user]/mcp-server/server.py
+Added stdio MCP server dev-utils with command: python C:/Users/[user]/mcp-server/server.py to local config
+File modified: C:\Users\[user]\.claude.json [project: C:\Users\[user]\scripter]
 
-lewis  …\scripter  master !?  v24.5.0  10:17  claude
+[user]  …\scripter  master !?  v24.5.0  10:17  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -390,15 +390,15 @@ If your MCP tools exceed 10% of your context window, Claude Code will automatica
 Now a quick recap.
 
 <!-- diagram from video at 03:05 -->
-*(on screen at 03:05: the same frame as 02:16, the terminal after `claude mcp add --transport stdio dev-utils -- python C:/Users/lewis/mcp-server/server.py`)*
+*(on screen at 03:05: the same frame as 02:16, the terminal after `claude mcp add --transport stdio dev-utils -- python C:/Users/[user]/mcp-server/server.py`)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  10:17  claude mcp add --transport stdio dev-utils -- python C:/Us
-ers/lewis/mcp-server/server.py
-Added stdio MCP server dev-utils with command: python C:/Users/lewis/mcp-server/server.py to local config
-File modified: C:\Users\lewis\.claude.json [project: C:\Users\lewis\scripter]
+[user]  …\scripter  master !?  v24.5.0  10:17  claude mcp add --transport stdio dev-utils -- python C:/Us
+ers/[user]/mcp-server/server.py
+Added stdio MCP server dev-utils with command: python C:/Users/[user]/mcp-server/server.py to local config
+File modified: C:\Users\[user]\.claude.json [project: C:\Users\[user]\scripter]
 
-lewis  …\scripter  master !?  v24.5.0  10:17  claude
+[user]  …\scripter  master !?  v24.5.0  10:17  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -413,9 +413,9 @@ MCP connects Claude Code to your external tools and data sources.
 *(on screen at 03:08: terminal, top lines cut off; the first line, half hidden at the top edge, reads "Added HTTP MCP server supabase with URL: https://mcp.supabase.com/mcp to project config")*
 
 ```
-File modified: C:\Users\lewis\scripter\.mcp.json
+File modified: C:\Users\[user]\scripter\.mcp.json
 
-lewis  …\scripter  master !?  v24.5.0  09:54  claude
+[user]  …\scripter  master !?  v24.5.0  09:54  claude
       Claude Code v2.1.81
       Opus 4.6 (1M context) · Claude Max
       ~\scripter
@@ -454,7 +454,7 @@ Add servers with Claude MCP add, scope them to your project with .mcp.json so th
 *(on screen at 03:21: terminal)*
 
 ```
-lewis  …\scripter  master !?  v24.5.0  09:51  claude mcp add --transport http linear-server https://mcp.
+[user]  …\scripter  master !?  v24.5.0  09:51  claude mcp add --transport http linear-server https://mcp.
 linear.app/mcp
 ```
 
