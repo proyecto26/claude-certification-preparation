@@ -1,0 +1,83 @@
+# Claude with Amazon Bedrock
+
+This course covers using Claude models through AWS Bedrock API, from basic requests through advanced agent implementations. You'll learn to make API calls, implement tool use, build RAG pipelines, work with MCP servers, and leverage features like Claude Code and computer use for automation.
+
+Source: https://academy.claude.com/courses/claude-with-amazon-bedrock
+
+## Lessons
+
+1. [Overview of Claude Models](01-overview-of-claude-models.md)
+2. [Accessing the API](02-accessing-the-api.md)
+3. [Making a request](03-making-a-request.md)
+4. [Multi-Turn conversations](04-multi-turn-conversations.md)
+5. [System prompts](05-system-prompts.md)
+6. [Temperature](06-temperature.md)
+7. [Streaming](07-streaming.md)
+8. [Controlling model output](08-controlling-model-output.md)
+9. [Structured data](09-structured-data.md)
+10. [Prompt evaluation](10-prompt-evaluation.md)
+11. [A typical eval workflow](11-a-typical-eval-workflow.md)
+12. [Generating test datasets](12-generating-test-datasets.md)
+13. [Running the eval](13-running-the-eval.md)
+14. [Model based grading](14-model-based-grading.md)
+15. [Code based grading](15-code-based-grading.md)
+16. [Prompt engineering](16-prompt-engineering.md)
+17. [Being clear and direct](17-being-clear-and-direct.md)
+18. [Being specific](18-being-specific.md)
+19. [Structure with XML tags](19-structure-with-xml-tags.md)
+20. [Providing examples](20-providing-examples.md)
+21. [Introducing tool use](21-introducing-tool-use.md)
+22. [Tool functions](22-tool-functions.md)
+23. [JSON Schema for tools](23-json-schema-for-tools.md)
+24. [Handling tool use responses](24-handling-tool-use-responses.md)
+25. [Running tool functions](25-running-tool-functions.md)
+26. [Sending tool results](26-sending-tool-results.md)
+27. [Multi-Turn conversations with tools](27-multi-turn-conversations-with-tools.md)
+28. [Adding multiple tools](28-adding-multiple-tools.md)
+29. [Batch tool use](29-batch-tool-use.md)
+30. [Structured data with tools](30-structured-data-with-tools.md)
+31. [Flexible tool extraction](31-flexible-tool-extraction.md)
+32. [The text editor tool](32-the-text-editor-tool.md)
+33. [Introducing Retrieval Augmented Generation](33-introducing-retrieval-augmented-generation.md)
+34. [Text chunking strategies](34-text-chunking-strategies.md)
+35. [Text embeddings](35-text-embeddings.md)
+36. [The full RAG flow](36-the-full-rag-flow.md)
+37. [Implementing the RAG flow](37-implementing-the-rag-flow.md)
+38. [BM25 lexical search](38-bm25-lexical-search.md)
+39. [A multi-search RAG pipeline](39-a-multi-search-rag-pipeline.md)
+40. [Reranking results](40-reranking-results.md)
+41. [Contextual retrieval](41-contextual-retrieval.md)
+42. [Extended thinking](42-extended-thinking.md)
+43. [Image support](43-image-support.md)
+44. [PDF support](44-pdf-support.md)
+45. [Citations](45-citations.md)
+46. [Prompt caching](46-prompt-caching.md)
+47. [Rules of prompt caching](47-rules-of-prompt-caching.md)
+48. [Introducing MCP](48-introducing-mcp.md)
+49. [MCP clients](49-mcp-clients.md)
+50. [Project setup](50-project-setup.md)
+51. [Defining tools with MCP](51-defining-tools-with-mcp.md)
+52. [The server inspector](52-the-server-inspector.md)
+53. [Implementing a client](53-implementing-a-client.md)
+54. [Defining resources](54-defining-resources.md)
+55. [Accessing resources](55-accessing-resources.md)
+56. [Defining prompts](56-defining-prompts.md)
+57. [Prompts in the client](57-prompts-in-the-client.md)
+58. [MCP review](58-mcp-review.md)
+59. [Claude Code in action](59-claude-code-in-action.md)
+60. [Adding MCP servers to Claude Code](60-enhancements-with-mcp-servers.md)
+61. [Parallelizing Claude Code](61-parallelizing-claude-code.md)
+62. [Automated debugging](62-automated-debugging.md)
+63. [Computer Use](63-computer-use.md)
+64. [How Computer Use works](64-how-computer-use-works.md)
+65. [Qualities of agents](65-qualities-of-agents.md)
+
+Not included: Final assessment quiz (`66-final-assessment-quiz`).
+
+## Downloads
+
+Local copies of the files linked from the lessons:
+
+- [downloads/report.zip](downloads/report.zip): linked from [lesson 34](34-text-chunking-strategies.md), [lesson 37](37-implementing-the-rag-flow.md)
+- [downloads/images.zip](downloads/images.zip): linked from [lesson 43](43-image-support.md)
+- [downloads/earth.zip](downloads/earth.zip): linked from [lesson 44](44-pdf-support.md), [lesson 45](45-citations.md)
