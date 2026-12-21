@@ -6,7 +6,26 @@
 
 At this point in the module, I've given you a high-level overview of how the RAG pipeline works.
 
-<!-- visual at 00:00 skipped: slide "Text Embeddings" with the score labels, same illustration as in the previous lesson, on screen during the introduction -->
+<!-- diagram from video at 00:00 -->
+*(on screen at 00:00: the slide "Text Embeddings" from the previous lesson, shown during the introduction)*
+
+```mermaid
+flowchart TB
+    T["Text Embeddings<br/>Each number is a “score” of some quality of the input text.<br/>We don’t know precisely what each number represents."]
+    L1["How “happy” the text is"] --> N1
+    L3["How much the text is talking about oceans"] --> N3
+    L5["How much the text is referring to driving"] --> N5
+    subgraph V["[0.279, -0.05, -0.009, 0.143, -0.229, 0.411, …]"]
+        N1["0.279"]
+        N2["-0.05"]
+        N3["-0.009"]
+        N4["0.143"]
+        N5["-0.229"]
+        N6["0.411"]
+    end
+    L2["How much the text is talking about fruit"] --> N2
+    L4["How “formal” the text is"] --> N4
+```
 
 We've spoken a little bit about text chunking, and we've got just a taste of text embeddings. So now we're going to take these three different topics, our high-level overview of the RAG process, text embeddings, and text chunking, and we're going to merge them all together and really understand the entire RAG pipeline.
 
@@ -43,6 +62,8 @@ flowchart LR
     L2["How much the text talks about software eng."] --> E1
 ```
 
+*(on screen: the red arrow of "How much the text talks about the medical field" points at the first number of the vector, and the arrow of "How much the text talks about software eng." at its second number)*
+
 Now in this example, we're going to pretend that we have this imaginary, super-perfect embedding model. And this embedding model has two very important characteristics. First, we're going to assume that it always returns embeddings of length two, so just two separate numbers. And we're going to also assume that we know exactly what each number is really scoring about the source text.
 
 Remember, in reality, that is not the case. But in this scenario, we're going to imagine we know exactly what each number is really talking about. So we're going to say that the first number is how much the text is talking about the medical field. And the second is how much the text is talking about software engineering.
@@ -68,6 +89,8 @@ flowchart LR
     E1 --> N1
     E2 --> N2
 ```
+
+*(on screen: the red arrow of "How much the text talks about the medical field" points at the first number of the vector, and the arrow of "How much the text talks about software eng." at its second number)*
 
 Now, you do not really have to understand normalization that much.
 
@@ -109,6 +132,8 @@ flowchart LR
     L2["How much the text talks about software eng."] --> E
 ```
 
+*(on screen: the red arrow of "How much the text talks about the medical field" points at the first number of the vector, and the arrow of "How much the text talks about software eng." at its second number)*
+
 Now, at this point in time, we're going to take that user's question, and we're going to run it through the exact same imaginary embedding model. In this scenario, because the user's question is asking specifically about software engineering, I'll give it a score of 0.89.
 
 And then because it's also talking about company, and again, software engineering is kind of tied up in the medical field, I'll give it a very slight medical score as well of 0.1. Now that we have this embedding, we're going to go and go through that normalization step again.
@@ -124,6 +149,8 @@ flowchart LR
     end
     E --> N1
 ```
+
+*(on screen: the red arrow of "How much the text talks about the medical field" points at the first number of the vector, and the arrow of "How much the text talks about software eng." at its second number)*
 
 And then finally, we're going to make use of our vector database. We're going to take the user's query.
 

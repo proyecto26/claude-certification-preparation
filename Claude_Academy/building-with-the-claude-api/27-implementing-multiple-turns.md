@@ -126,10 +126,12 @@ flowchart TD
         T2["ToolUseBlock(<br/>id='po9',<br/>input={'expression': '30 + 30'},<br/>name='calculator',<br/>type='tool_use'<br/>)"]
     end
     MC --> A["For each ToolUseBlock…"]
-    A --> B["Run the specified tool with the given inputs"]
-    B --> C["Take the output from the tool and put it into a ToolResultBlock"]
-    C --> D["Return all the ToolResultBlocks"]
+    A ~~~ B["Run the specified tool with the given inputs"]
+    B ~~~ C["Take the output from the tool and put it into a ToolResultBlock"]
+    C ~~~ D["Return all the ToolResultBlocks"]
 ```
+
+*(on screen: one thick arrow leaves the "message.content" box and runs down beside the four grey boxes; there are no arrows between the boxes)*
 
 We don't really care about that text block too much. So I'm going to delete it out of this diagram.
 
@@ -224,7 +226,7 @@ There might be a scenario where we run into some kind of error when we are runni
 
 I'm going to fix my indentation like so. And then if I get down into the accept statement down here, I still want to put together a tool result block and add it into this list. But now I want to have an is error of true. And I probably want to take the error message and put it into the content field right here.
 
-So that cloud gets some better understanding of what error just occurred. So I'm going to copy tool result block right here, paste it down inside of the accept statement. I'm going to change is error to true. And then for content, I'm going to put in an F string where I put an error with E.
+So that Claude gets some better understanding of what error just occurred. So I'm going to copy tool result block right here, paste it down inside of the accept statement. I'm going to change is error to true. And then for content, I'm going to put in an F string where I put an error with E.
 
 <!-- diagram from video at 10:52 -->
 *(on screen at 10:52: the `try` / `except` of the page block "import json" below, but still inside the `if` and still calling the tool function directly; only these lines differ)*
@@ -235,7 +237,7 @@ So that cloud gets some better understanding of what error just occurred. So I'm
                 tool_output = get_current_datetime(**tool_request.input)
 ```
 
-So again, I'm providing some information back to cloud, helping you understand why an error occurred. And remember, whenever an error does occur, cloud might try to run your tool again with some better arguments or better formed arguments. Okay. So that's our first improvement.
+So again, I'm providing some information back to Claude, helping you understand why an error occurred. And remember, whenever an error does occur, Claude might try to run your tool again with some better arguments or better formed arguments. Okay. So that's our first improvement.
 
 Now, the second improvement I want to make right now, we only are considering one single type of tool, the get current date time tool. Remember later on, we might have multiple different tools.
 

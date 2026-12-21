@@ -63,11 +63,13 @@ Now, of course, I could just edit this file manually, but instead, we will updat
 Now, in total, to do all this stuff, a couple of different steps we have to go through. So, just to help you understand the code side of it and keep everything in line, I came up with this quick checklist of items that we're going to go through.
 
 <!-- diagram from video at 01:46 -->
+*(on screen: the boxes are stacked with one arrow running down beside them, first to last; there are no arrows between the boxes)*
+
 ```mermaid
 flowchart TB
-    A["Add functions to validate JSON/Python/Regex"] --> B["Make sure our dataset test cases indicate the type of generated content (JSON, Python, or Regex)"]
-    B --> C["Update our draft prompt to make it clear we only want the relevant JSON/Python/Regex"]
-    C --> D["Merge the scores from the model grader and the code grader"]
+    A["Add functions to validate JSON/Python/Regex"] ~~~ B["Make sure our dataset test cases indicate the type of generated content (JSON, Python, or Regex)"]
+    B ~~~ C["Update our draft prompt to make it clear we only want the relevant JSON/Python/Regex"]
+    C ~~~ D["Merge the scores from the model grader and the code grader"]
 ```
 
 So, our first item, add in functions to validate JSON, Python, and regular expressions. For this, I'm going to flip back over to my notebook.
@@ -237,7 +239,7 @@ Average score: 8.166666666666666
 
 So, now the question is, is this good or not?
 
-Well, the real answer to that is that we just don't know. The only way we're going to know is if we now try to change our prompt in some way and hopefully get a better score. For more information, visit www.fema.gov
+Well, the real answer to that is that we just don't know. The only way we're going to know is if we now try to change our prompt in some way and hopefully get a better score.
 
 ### Lesson notes
 
@@ -313,8 +315,6 @@ To get better results from your AI model, make your prompt instructions more spe
 * Respond only with Python, JSON, or a plain Regex
 * Do not add any comments or commentary or explanation
 ```
-
-
 
 You can also use a pre-filled assistant message with code blocks to encourage the model to return just the raw code:
 

@@ -28,10 +28,10 @@ The issue is that in some cases, there are some big limitations on what a MCP se
 <!-- diagram from video at 00:57 -->
 ```mermaid
 flowchart TB
-    C["MCP Client"] <--> J["JSON<br/>Message"]
-    J <--> S["MCP Server"]
-    J --> E["Example Message"]
+    C["MCP Client"] <-->|"JSON<br/>Message"| S["MCP Server"]
 ```
+
+*(on screen: the "JSON Message" box sits on the single client–server arrow, and a red arrow points from it to the code panel captioned "Example Message")*
 
 <!-- diagram from video at 00:57 -->
 *(on screen at 00:57: the code panel labeled "Example Message" on that slide)*
@@ -173,7 +173,7 @@ And it also must have an ID as well. Now, out of this entire file, what I really
 I'll then scroll up just a little bit. And I'm going to find a comment that says server messages and a comment that says client messages.
 
 <!-- diagram from video at 03:34 -->
-*(on screen at 03:34: near the end of schema.ts, lines 1316-1359, put together from several scroll positions over the next 15 seconds; the narrator selects the comments "Server messages" and "Client messages" with the mouse; the `ServerResult` list continues below line 1359 and is not transcribed here)*
+*(on screen at 03:34: near the end of schema.ts, lines 1316-1366 (the end of the file), put together from several scroll positions over the next 15 seconds; the narrator selects the comments "Server messages" and "Client messages" with the mouse)*
 
 ```typescript
 /* Client messages */
@@ -220,6 +220,13 @@ export type ServerResult =
   | EmptyResult
   | InitializeResult
   | CompleteResult
+  | GetPromptResult
+  | ListPromptsResult
+  | ListResourceTemplatesResult
+  | ListResourcesResult
+  | ReadResourceResult
+  | CallToolResult
+  | ListToolsResult;
 ```
 
 You'll notice that inside these two sections, there are some kind of similarly named types. So inside of client messages, there are client request, client notification, and client result.
@@ -250,7 +257,7 @@ We have a initialized request that gets paired up with a initialized result. All
 The other type of messages that we're going to work with are notification messages. These are more like events. They tell the client or the server about something that just occurred, but they don't really need a response. So we have types like progress notification, logging message notification, tool has changed notification, and so on.
 
 <!-- diagram from video at 05:10 -->
-*(on screen at 05:10: schema.ts in the browser again, the same lines 1316-1359 as at 03:34, with GitHub's symbol side panel open; while speaking the narrator selects with the mouse, in turn, the members of `ClientRequest`, then of `ServerRequest`, then of `ServerNotification`, then of `ClientNotification`)*
+*(on screen at 05:10: schema.ts in the browser again, the same lines as at 03:34, with GitHub's symbol side panel open; while speaking the narrator selects with the mouse, in turn, the members of `ClientRequest`, then of `ServerRequest`, then of `ServerNotification`, then of `ClientNotification`)*
 
 Now back inside of the type file that we were looking at a moment ago, you may have noticed that we have the headers here of server messages and client messages. These comments and the types inside of each one are meant to indicate whether or not these types of messages are meant to be sent by the client or the server. So for example, this client request type describes all of the different types of requests that are expected to be sent from the client. And likewise down here, these are all requests that are expected to be sent from the server and the same thing for server notifications.
 

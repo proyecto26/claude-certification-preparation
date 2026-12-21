@@ -140,9 +140,11 @@ flowchart LR
     end
     subgraph P[" "]
         direction TB
-        S1["Tokenize user query"] --> S2["See how often each term occurs across all documents"] --> S3["Terms used less frequently are given more importance"] --> S4["Find the text chunk that uses the higher weighted terms more often"]
+        S1["Tokenize user query"] ~~~ S2["See how often each term occurs across all documents"] ~~~ S3["Terms used less frequently are given more importance"] ~~~ S4["Find the text chunk that uses the higher weighted terms more often"]
     end
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 Now this is short for best match 25. In the rest of this video, I'm going to give you a high level overview of how this algorithm works, and we're going to take a look at a notebook that actually implements BM25. So we'll be able to play around with it directly and see what kind of search results we get.
 
@@ -259,12 +261,26 @@ So I'll ask what happened with incident 2023 Q4 0 1 1. And I'm going to ask for 
 And again, I'm only going to print out the first 200 lines. And then how about a new line, a couple of separators, and another new line.
 
 <!-- diagram from video at 08:19 -->
-*(on screen at 08:19: the three finished cells of `004_bm25.ipynb`; same code as the page block under "Implementing BM25 Search" below, except that each cell starts with its own comment, there is a blank line after `store = BM25Index()`, the print loop has no "# Print results" comment, and the print line is written as shown)*
+*(on screen at 08:19: the three finished cells of `004_bm25.ipynb`)*
 
 ```python
 # 1. Chunk the text by section
+chunks = chunk_by_section(text)
+```
+
+```python
 # 2. Create a BM25 store and add each chunk to it
+store = BM25Index()
+
+for chunk in chunks:
+    store.add_document({"content": chunk})
+```
+
+```python
 # 3. Search the store
+results = store.search("What happened with INC-2023-Q4-011?", 3)
+
+for doc, distance in results:
     print(distance, "\n", doc["content"][0:200],"\n----\n")
 ```
 
@@ -329,7 +345,7 @@ We have semantic search put together, and we have this kind of more lexical, a l
         self._update_stats_add(doc_tokens)
 ```
 
-Down here as well.
+Down here as well. So now that we have these two separate search systems, one which implements semantic search, and one which implements lexical search, we're going to come back in the next video, and we're going to merge these two search systems together.
 
 <!-- diagram from video at 09:29 -->
 *(on screen at 09:29: the same cell scrolled further to `search`; the method continues below the window edge)*

@@ -14,7 +14,7 @@
 
 ### Video: The 4D Framework
 
-We want you to build lasting AI Fluency. That means giving you the tools to use AI efficiently, ethically, and safely, no matter what challenges you might face. In this video, we'll walk through the 4D Framework.
+We want you to build lasting AI Fluency. That means giving you the tools to use AI efficiently, ethically, and safely, no matter what challenges you might face. In this video, we'll walk through the 4D Framework. Four interconnected competencies that, when combined, transform how you work with AI.
 
 <!-- diagram from video at 00:16 ("The 4D Framework" slide) -->
 ```mermaid
@@ -32,8 +32,6 @@ flowchart TD
   DEL <--> DIL
   DES <--> DIS
 ```
-
-Four interconnected competencies that, when combined, transform how you work with AI.
 
 To help you apply this framework, we'll look at two modes of interaction with AI.
 
@@ -145,12 +143,12 @@ This goes beyond writing good prompts. It starts with defining what you want, yo
 
 "Summarize this report for a non-technical executive audience focusing on the three highest impact findings in under 300 words."
 
-But you can also define how the AI approaches your request.
-
 <!-- diagram from video at 01:52 (same Claude UI, new prompt) -->
 *(on screen at 01:52: Claude UI)*
 
 > Summarize this report for a non-technical, executive audience, focusing on the three highest impact findings in under 300 words.
+
+But you can also define how the AI approaches your request.
 
 Think of it like giving instructions to a collaborator, specifying the steps, the order of operations, or the reasoning approach you want the AI to follow. And you can shape the AI's behavior during your collaboration as well.
 
@@ -550,7 +548,7 @@ flowchart TD
   class C faded
 ```
 
-And it means taking responsibility for verifying and vouching for the outputs you use or share. You check every claim, confirm accuracy, and make sure any final deliverable generally represents your goals and standards. You're always accountable for the final result.
+And it means taking responsibility for verifying and vouching for the outputs you use or share.
 
 <!-- diagram from video at 05:12 (same list; all three boxes lit) -->
 ```mermaid
@@ -561,6 +559,8 @@ flowchart TD
     C["Verify accuracy of AI outputs"]
   end
 ```
+
+You check every claim, confirm accuracy, and make sure any final deliverable generally represents your goals and standards. You're always accountable for the final result.
 
 Delegation and Diligence work together as a loop.
 

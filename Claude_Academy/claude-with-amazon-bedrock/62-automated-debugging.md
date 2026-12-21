@@ -22,13 +22,13 @@ But specifically in a production environment, I am running into this error. To f
 
 So I've got an error message here. It states the provided model identifier is invalid. And then I've got a lot of debug information included in here as well. So I, as an engineer, could take this error message, which I had to hunt down inside of my logs, and do a little bit of local debugging to try to figure out why this is failing in production, but not locally.
 
-Alternatively, I could delegate this entire task off to Cloud. Let me show you how. Inside of my GitHub repository for this project, I created a GitHub action, which is going to run automatically every day, very early in the morning.
+Alternatively, I could delegate this entire task off to Claude. Let me show you how. Inside of my GitHub repository for this project, I created a GitHub action, which is going to run automatically every day, very early in the morning.
 
 On the screen right now, I have the results of a sample run from earlier today. I'll show you some of these logs from the GitHub action in just a moment. But first, let me show you a diagram that's going to help you understand what is going on inside this. Okay.
 
-So whenever this GitHub action runs, it's going to check out my repository, install some dependencies, and then install and set up cloud code. I then also install an AWS CLI, which allows me to reach out and get some logs from CloudWatch. I then pass off some directions to cloud code.
+So whenever this GitHub action runs, it's going to check out my repository, install some dependencies, and then install and set up Claude Code. I then also install an AWS CLI, which allows me to reach out and get some logs from CloudWatch. I then pass off some directions to Claude Code.
 
-I ask it to reach out to CloudWatch and find all the errors that have occurred in the last 24 hours. I also include some logic in there to remove duplicate errors and reduce the total number of errors down just to be manageable for cloud's context window. Once cloud has a list of errors, it then iterates over them and attempts to fix each one. And then once cloud hopefully has successfully fixed these errors, it will commit those changes and automatically open a pull request where I can view its work.
+I ask it to reach out to CloudWatch and find all the errors that have occurred in the last 24 hours. I also include some logic in there to remove duplicate errors and reduce the total number of errors down just to be manageable for Claude's context window. Once Claude has a list of errors, it then iterates over them and attempts to fix each one. And then once Claude hopefully has successfully fixed these errors, it will commit those changes and automatically open a pull request where I can view its work.
 
 So in this case, as we just saw, I'm getting an error in our production environment and I saw that error inside the logs. If I now go over to my list of pull requests right here, I'll see that Claude automatically ran. It automatically found the issue, applied a fix, and then created a pull request. So now I could very easily review this pull request right here.
 

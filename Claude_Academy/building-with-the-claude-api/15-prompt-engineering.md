@@ -21,12 +21,14 @@ Remember, prompt engineering is all about taking a prompt that we've written and
 - **Note:** I made an improved version of the eval pipeline, you can find it in the “*001_prompting.ipynb*” file. Be sure to use this file!
 
 <!-- diagram from video at 00:28 -->
+*(on screen: the five boxes are stacked with one arrow running down beside them, first to last; the only arrow between boxes is "Repeat")*
+
 ```mermaid
 flowchart TB
-    A["Set a goal"] --> B["Write an initial prompt"]
-    B --> C["Eval the prompt"]
-    C --> D["Apply a prompt engineering technique"]
-    D --> E["Re-eval to verify better performance"]
+    A["Set a goal"] ~~~ B["Write an initial prompt"]
+    B ~~~ C["Eval the prompt"]
+    C ~~~ D["Apply a prompt engineering technique"]
+    D ~~~ E["Re-eval to verify better performance"]
     E -->|"Repeat"| D
 ```
 
@@ -281,7 +283,7 @@ If you open up that file inside of your browser with a simple drag and drop, you
 
 You can also see the actual output, too. So, I'm going to use this little dashboard quite a bit in order to take a look at the output of the eval and understand how I actually need to improve my prompt. All right, I apologize for the long video here, but now hopefully you have an idea of some of the setup that we're doing inside of this module.
 
-So, now all we really have to do, as you can see, we have a really bad score right now.
+So, now all we really have to do, as you can see, we have a really bad score right now. All we have to do is start to improve our prompt.
 
 ### Lesson notes
 

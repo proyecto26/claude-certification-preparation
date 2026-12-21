@@ -177,6 +177,8 @@ def print_verdicts(judged, calibrate: bool):
     "top_risk": "Utility relocation by the gas company is running four weeks behind their committed schedule."
 ```
 
+*(on screen a moment later, as the file scrolls: another `multi_project` entry with `"project_id": "MER-2566"`, `"schedule_status": "delayed"` and `"top_risk": "Long-lead switchgear procurement now shows a 22-week lead time, threatening the cutover date."`)*
+
 And then 10, we're going to have a missing risk section, which is a common foot gun that happens in our organization here.
 
 <!-- diagram from video at 02:33 -->

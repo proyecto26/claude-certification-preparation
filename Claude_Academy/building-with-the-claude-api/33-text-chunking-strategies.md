@@ -251,13 +251,15 @@ So, for example, the third chunk down here, unfortunately, does not really inclu
 flowchart LR
     T["Workaround: Each chunk gets some overlap with neighboring chunks"]
     subgraph SD["Source Document"]
-        A1["(solid outline, the original chunk 1, extended by a dashed outline, the overlap)"]
+        A1["This year our company engaged in many areas of research.<br/><br/>#35;#35; Section 1: Medical Research<br/><br/>This year saw significant strides in our understanding of XDR-47, a “bug” we have not seen before.<br/><br/>#35;#35; Section 2: Software Engineering<br/><br/>This division dedicated significant effort to studying various infection vectors in our distributed systems"]
     end
     subgraph OC["Output Chunks"]
         O1["This year our company engaged in many areas of research.<br/><br/>#35;#35; Section 1: Medical Research<br/><br/>This year saw significant strides in our understanding of XDR-47, a “bug” we have not seen before."]
     end
     A1 --> O1
 ```
+
+*(on screen: in the source document a solid outline marks the original chunk 1 and a dashed outline extends it by the overlap; the arrow leaves that outlined area)*
 
 An overlap strategy is where we are still going to do size-based chunking, but we're also going to include a little bit of overlap from the neighboring chunks.
 
@@ -268,13 +270,15 @@ So, for example, we have the original chunk 1 right here, but we might decide to
 flowchart LR
     T["Workaround: Each chunk gets some overlap with neighboring chunks"]
     subgraph SD["Source Document"]
-        A2["(solid outline, the original chunk 2, extended by a dashed outline, the overlap before and after it)"]
+        A2["This year our company engaged in many areas of research.<br/><br/>#35;#35; Section 1: Medical Research<br/><br/>This year saw significant strides in our understanding of XDR-47, a “bug” we have not seen before.<br/><br/>#35;#35; Section 2: Software Engineering<br/><br/>This division dedicated significant effort to studying various infection vectors in our distributed systems"]
     end
     subgraph OC["Output Chunk"]
         O2["#35;#35; Section 1: Medical Research<br/><br/>This year saw significant strides in our understanding of XDR-47, a “bug” we have not seen before.<br/><br/>#35;#35; Section 2: Software Engineering<br/><br/>This division dedicated significant"]
     end
     A2 --> O2
 ```
+
+*(on screen: in the source document a solid outline marks the original chunk 2 and a dashed outline extends it by the overlap before and after it; the arrow leaves that outlined area)*
 
 So with this strategy, we are going to end up with a decent amount of duplicated text. For example, in this case, we have section 1 medical research inside the second chunk, and that was also included inside the first one as well.
 

@@ -49,13 +49,15 @@ flowchart TB
         S3["Create a rendering"]
         S4["Ask Claude to grade the rendering against the original image. If there are issues, fix them"]
         D["Done"]
-        S1 --> S2 --> S3 --> S4 --> D
+        S1 ~~~ S2 ~~~ S3 ~~~ S4 ~~~ D
         S4 --> S2
     end
     subgraph APP["Image To CAD"]
         DZ["Drag and drop an image of your part here and we’ll create a STEP file for you"]
     end
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 We might take the image that the user uploaded and feed it into Claude and ask Claude to describe this object in great detail. Then we could take that description, feed it back into Claude separately, and ask Claude to use a Python library called CAD Query to model the object. CAD Query is a Python library that allows you to do 3D solid modeling, and then you can output a step file from that process. Now, it's entirely possible that Claude is not going to get this model entirely accurate the first time around.
 
@@ -78,7 +80,7 @@ flowchart TB
         S3["Create a rendering"]
         S4["Ask Claude to grade the rendering against the original image. If there are issues, fix them"]
         D["Done"]
-        S1 --> S2 --> S3 --> S4 --> D
+        S1 ~~~ S2 ~~~ S3 ~~~ S4 ~~~ D
         S4 --> S2
     end
     subgraph R[" "]
@@ -88,6 +90,8 @@ flowchart TB
         G -->|"Accepted"| O["Output"]
     end
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 The idea behind this workflow is that we push some input into something called a producer. In our case, the producer is Claude, using the CAD query library to model a part, and then creating a rendering out of it.
 

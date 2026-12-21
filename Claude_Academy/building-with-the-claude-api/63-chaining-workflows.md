@@ -23,11 +23,13 @@ flowchart TB
     S4["Write a script for a short format video"]
     S5["Use an AI avatar and text to speech to create a video"]
     S6["Post the video to social media"]
-    S1 --> S2 --> S3 --> S4 --> S5 --> S6
+    S1 ~~~ S2 ~~~ S3 ~~~ S4 ~~~ S5 ~~~ S6
     S2 ~~~ N2["Use Claude<br/>here"]
     S3 ~~~ N3["Use Claude<br/>here"]
     S4 ~~~ N4["Use Claude<br/>here"]
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 We don't really need a fancy agent with a ton of fancy tools to implement this.
 

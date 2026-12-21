@@ -50,14 +50,13 @@ flowchart TB
     subgraph YC["Your Computer"]
         C["MCP Client"]
     end
-    J["JSON<br/>Message"]
     subgraph H["Hosted at<br/>https://mcp-server.com/mcp"]
         S["MCP Server"]
     end
-    C <--> J
-    J <--> S
-    HC["HTTP<br/>Connection"] --> J
+    C <-->|"JSON<br/>Message"| S
 ```
+
+*(on screen: the "JSON Message" box sits on the single client–server arrow, and the label "HTTP Connection" points to that arrow with a red pointer)*
 
 So that is the big issue that I want you to be aware of. There are some settings that are going to restrict the functionality of the server when you are using this particular transport. So if you are ever developing an application on your local machine and everything is working just fine with the standard IO transport, and then you deploy and you start to use the HTTP transport and things aren't working quite so well, this is the video you want to come back to to understand what is going on.
 
@@ -77,7 +76,6 @@ mcp = FastMCP(
 )
 
 mcp.add_tool(research)
-
 
 def run():
     mcp.run(transport="streamable-http")
@@ -300,8 +298,6 @@ Sampling was being used to author the final research report. Now I do have some 
 - **Response** from **Server** → Client ✔
 - **Initial request** from **Server** → Client ✗
 - **Response** from **Client** → Server ?
-
-Let's take a look at how the transport actually works and exactly what those caveats are in just a moment.
 
 ### Lesson notes
 

@@ -16,14 +16,10 @@ The [2026-07-28 revision](https://modelcontextprotocol.io/specification/2026-07-
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart TB
-    C["MCP Client"]
-    subgraph CH[" "]
-        J["JSON<br/>Message"]
-    end
-    C <--> J
-    J <--> S["MCP Server"]
-    T["Transport"] --> CH
+    C["MCP Client"] <-->|"JSON<br/>Message"| S["MCP Server"]
 ```
+
+*(on screen: a red outline encloses the single client–server arrow with its "JSON Message" box, and a red arrow points to that outline from the label "Transport")*
 
 As we discussed a moment ago, clients and servers communicate by exchanging JSON objects that we refer to as messages. Now, JSON in general can be transmitted between a client and a server in a wide variety of different ways. For example, we can make a HTTP request, we could use WebSockets, we could even write out a postcard with some JSON and then send it to someone else and have them manually type that JSON into a server. So there really are a tremendous number of ways to send and receive JSON.
 
@@ -67,7 +63,6 @@ import asyncio
 
 mcp = FastMCP(name="Demo Server", log_level="ERROR")
 
-
 print("=== MCP STDIO Transport Demo ===")
 
 print("Example messages:")
@@ -79,7 +74,6 @@ print(
     '{"jsonrpc": "2.0", "method": "tools/call", "params": {"_m
 )
 print("\n" + "=" * 50 + "\n")
-
 
 @mcp.tool()
 ```
@@ -97,7 +91,6 @@ import asyncio
 
 mcp = FastMCP(name="Demo Server", log_level="ERROR")
 
-
 @mcp.tool()
 async def add(a: int, b: int, ctx: Context) -> int:
     await ctx.info("Preparing to add...")
@@ -105,7 +98,6 @@ async def add(a: int, b: int, ctx: Context) -> int:
     await ctx.report_progress(80, 100)
 
     return a + b
-
 
 if __name__ == "__main__":
     mcp.run(transport="stdio")
@@ -130,7 +122,6 @@ Example messages:
 
 {"jsonrpc": "2.0", "method": "tools/call", "params": {"_meta": {"progressToken": "abc123"}, "name": "add", "arguments": {"a": 5, "b": 3}}, "id": 3}
 
-
 ==================================================
 
 ```
@@ -154,8 +145,6 @@ And when I run this one, I'll immediately get back one response, and then anothe
 
 ```text
 {"jsonrpc": "2.0", "method":"notifications/initialized"}
-
-
 
 {"jsonrpc": "2.0", "method": "tools/call", "params": {"_meta": {"progressToken": "abc123"}, "name": "add", "arguments": {"a": 5, "b": 3}}, "id": 3}
 {"method":"notifications/message","params":{"level":"info","data":"Preparing to add..."},"jsonrpc":"2.0"}
@@ -347,7 +336,7 @@ All right. Now, I know that the last couple of minutes in this video and the seq
 
 The whole point of all this is to help you understand that the standard IO transport is really fantastic because at any point in time, the client or the server can initiate communication. Either one can send a request at any point in time and expect to get back a response. Here's the key thing. That is not going to be the case with a streamable HTTP transport.
 
-There are some scenarios where the streamable HTTP transport does not allow for this situation. There are some cases where the server cannot send some initial request off to the client. And that's the tricky thing to understand about the streamable HTTP transport. So now we're going to take a pause right here, come back, we're going to start to take a look at the HTTP transport, and we're going to see this particular scenario and understand that, yeah, there's something a little bit tricky about this that you definitely need to understand when you are developing your own MCP servers.
+There are some scenarios where the streamable HTTP transport does not allow for this situation. There are some cases where the server cannot send some initial request off to the client. And that's the tricky thing to understand about the streamable HTTP transport.
 
 ### Lesson notes
 

@@ -16,8 +16,10 @@ flowchart TB
     S2["Use ‘python-dotenv’ to store and load your API key<br/>Directions for creating API key in previous lecture"]
     S3["Create a client to make requests to the Anthropic API"]
     S4["Make a request and examine the response!"]
-    S1 --> S2 --> S3 --> S4
+    S1 ~~~ S2 ~~~ S3 ~~~ S4
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 So step one, we're going to open up a Jupyter notebook and install the Anthropic Python SDK along with a package called python.env.
 

@@ -138,7 +138,20 @@ class SearchIndex(Protocol):
 
 Once again, there's a lot of setup up here. So I've got the vector database implementation, the BM25 implementation, and now I've added in a implementation for the retriever class as well.
 
-<!-- visual at 03:44 skipped: code illustration, same code as the first lines (`__init__` and `add_document`) of the page block "class Retriever:" below -->
+<!-- code from video at 03:44 -->
+*(on screen at 03:44: the notebook cell scrolled to `class Retriever`; `add_document` is selected. The on-screen `__init__` has type hints and a guard that the page block below leaves out)*
+
+```python
+class Retriever:
+    def __init__(self, *indexes: SearchIndex):
+        if len(indexes) == 0:
+            raise ValueError("At least one index must be provided")
+        self._indexes = list(indexes)
+
+    def add_document(self, document: Dict[str, Any]):
+        for index in self._indexes:
+            index.add_document(document)
+```
 
 The retriever has method of add document, and if you call add document, it's just going to take whatever document you pass in and pass it off to each of the different indexes that are contained inside the retriever. So in our case, our indexes are the vector index and the BM25 index.
 

@@ -94,7 +94,7 @@ Graded 50/50 test cases
 Average score: 3.92
 ```
 
-Definitely an improvement, but still not great. So let's move on to the next video and take a look at our next prompt engineering topic in order to improve our prompt a little bit more.
+Definitely an improvement, but still not great.
 
 ### Lesson notes
 
