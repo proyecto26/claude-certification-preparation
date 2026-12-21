@@ -1,0 +1,47 @@
+# Vertex AI Setup
+
+> Source: https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai/vertex-ai-setup · 6 min
+
+In the next video we will be making a request to Vertex AI in order to call a Claude model. To do so, you need to go through a little bit of setup.
+
+##### Step One: Ensure Anthropic models are enabled in Vertex
+
+- In your browser, navigate to [https://console.cloud.google.com/vertex-ai/dashboard](https://console.cloud.google.com/vertex-ai/dashboard)
+- In the left hand nav, click on **'Model Garden'**
+
+**![Vertex AI left nav in the Google Cloud console, with an arrow pointing to Model Garden under Tools, below Dashboard.](images/4ed45039d908.png)**
+
+- In the **'Search models'** box, enter **'Anthropic'**
+
+**![Google Cloud Model Garden with "Anthropic" typed in the Search models box and a dropdown list of Claude models to click.](images/62117edb2bb3.png)**
+
+- Click on the model that you want to use.
+
+##### Step Two: Enable the Model
+
+- Once you've found the model you want to use, you may need to enable it. On the model information page, click the **'Enable'** button
+- If you don't see an **'Enable'** button then you already have access to the model
+
+![Google Cloud model information page for a Claude model, with an arrow marking the "Enable" button.](images/6516b221ada0.png)
+
+##### Step Three: Install the gcloud CLI
+
+If you don't already have the gcloud CLI installed, follow the directions here to install and authenticate with the CLI: [https://cloud.google.com/sdk/docs/install](https://cloud.google.com/sdk/docs/install)
+
+##### Step Four: Login and set up authentication with the gcloud CLI
+
+If you have not already logged in to the gcloud CLI, do so by running:
+
+```bash
+gcloud init
+gcloud auth login
+```
+
+Then, set your project ID and set your default credentials:
+
+```bash
+gcloud config set project YOUR_PROJECT_ID
+gcloud auth application-default login
+```
+
+That's it! The Anthropic SDK will automatically use these credentials when attempting to access Vertex.
