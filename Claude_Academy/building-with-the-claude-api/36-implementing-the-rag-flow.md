@@ -149,11 +149,13 @@ Now, I went over this step rather quickly. So let's do a quick aside and explain
 ```mermaid
 flowchart LR
     subgraph H[" "]
-        S1["Chunk source text"] --> S2["Generate embeddings"] --> S3["Store embeddings in vector database"] --> S4["Embed user query, find closest embeddings"]
+        S1["Chunk source text"] ~~~ S2["Generate embeddings"] ~~~ S3["Store embeddings in vector database"] ~~~ S4["Embed user query, find closest embeddings"]
     end
     Q["[0.1, 0.89]<br/>User query"] -- "Please give us the vector that is “closest” to this one" --> VDB["Vector Database"]
     VDB --> R["[0.295, 0.955]<br/>‘Section 2: Software Engineering...’"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 Now, when we get back this list right here, just getting the number by itself, just getting the embedding is not really useful to us because the embedding, it doesn't really have a lot of meaning to you and I as developers. What we really care about is the text associated with that embedding. So usually, whenever you store these different embeddings inside of your vector database, you're also going to include either the text from the chunk that the embedding was generated from, or at least the ID of the chunk, something to at least point you back to the original chunk text. So in this case, I'm going to include the original chunk text along with each embedding again, just so when we do the lookup later on and I get back the most similar chunks, I've got the actual text that I'm looking for now onto step four.
 

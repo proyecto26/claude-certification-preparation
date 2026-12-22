@@ -158,7 +158,7 @@ And my restrictions will be dietary restrictions of the athlete. Now, last input
 So, I'm going to dial mine personally way up. I do not recommend you do this. I recommend you leave it at like two or three, just to make sure all your evals run very quickly. But again, I'm going to dial mine all the way up to 50.
 
 <!-- diagram from video at 06:22 -->
-*(on screen at 06:22: editor, the cell just before he runs it; he uses 50 test cases, the page block under "Generating Test Data" below keeps 3 and has no comments)*
+*(on screen at 06:22: editor, the cell just before he runs it; he uses 50 test cases)*
 
 ```python
 dataset = evaluator.generate_dataset(
@@ -234,7 +234,26 @@ So, I'm going to write in my initial starting prompt here and I'm going to use a
 
 So, the first one will be the height and I'm going to copy paste that just to save a little bit of time and update the keys on each one. So, make sure you have first height and then we want the weight and then our goal and then restrictions.
 
-<!-- visual at 08:20 skipped: code illustration, the `run_prompt` cell with the finished starter prompt: same code as the page block under "Writing Your Initial Prompt" below, with the two comment lines from the empty cell still above the function -->
+<!-- diagram from video at 08:20 -->
+*(on screen at 08:20: the `run_prompt` cell with the finished starter prompt)*
+
+```python
+# Define and run the prompt you want to evaluate, returning the raw model output
+# This function is executed once for each test case
+def run_prompt(prompt_inputs):
+    prompt = f"""
+    What should this person eat?
+
+    - Height: {prompt_inputs["height"]}
+    - Weight: {prompt_inputs["weight"]}
+    - Goal: {prompt_inputs["goal"]}
+    - Dietary restrictions: {prompt_inputs["restrictions"]}
+    """
+
+    messages = []
+    add_user_message(messages, prompt)
+    return chat(messages)
+```
 
 All right. Once we have our starter prompt in here, I'm going to run that cell and then let's do our eval.
 
@@ -242,7 +261,21 @@ So, we can run our eval down here at the very bottom. Now, before we run our eva
 
 It's going to be a string. This string is going to be used during the model grading process. This extra criteria thing just allows you and I as developers to put in some extra criteria that the model should consider whenever it's doing some grading. So, I'm going to say specifically to make sure that the output should include a daily caloric total, a macro nutrient breakdown, and meals with exact foods, portions, and timing.
 
-<!-- visual at 09:18 skipped: code illustration, the `results = evaluator.run_evaluation(...)` cell with the `extra_criteria` string he typed: same code as the page block under "Adding Evaluation Criteria" below -->
+<!-- diagram from video at 09:18 -->
+*(on screen at 09:18: the evaluation cell with the `extra_criteria` string he typed)*
+
+```python
+results = evaluator.run_evaluation(
+    run_prompt_function=run_prompt,
+    dataset_file="dataset.json",
+    extra_criteria="""
+    The output should include:
+    - Daily caloric total
+    - Macronutrient breakdown
+    - Meals with exact foods, portions, and timing
+    """
+)
+```
 
 Again, this is just going to add in a little bit of extra validation or a little bit of extra grading criteria. Alright, so now, let's run our evaluation for the first version of our prompt and see how we're doing. Alright, we get a absolutely terrible score. I get a 2.32.
 

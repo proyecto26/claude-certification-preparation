@@ -9,16 +9,27 @@ With our dataset generation complete, we now need to take every record in that d
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart LR
-    S1["Draft a Prompt"] --> S2["Create an Eval<br/>Dataset"] --> S3
+    subgraph S1["Draft a Prompt"]
+        P["prompt = f#quot;#quot;#quot;<br/>Please answer the user's question:<br/>{question}<br/>#quot;#quot;#quot;"]
+    end
+    subgraph S2["Create an Eval Dataset"]
+        Q0["Question"]
+        Q1["What's 2+2?"]
+        Q2["How do I make oatmeal?"]
+        Q3["How far away is the Moon?"]
+    end
     subgraph S3["Feed Through Claude"]
-        P1["Please answer the<br/>user's question:<br/>What's 2+2?"] --> C["Claude"]
-        P2["Please answer the<br/>user's question:<br/>How do I make oatmeal?"] --> C
-        P3["Please answer the<br/>user's question:<br/>How far away is the<br/>Moon?"] --> C
+        I1["Please answer the<br/>user's question:<br/>What's 2+2?"] --> C["Claude"]
+        I2["Please answer the<br/>user's question:<br/>How do I make oatmeal?"] --> C
+        I3["Please answer the<br/>user's question:<br/>How far away is the<br/>Moon?"] --> C
         C --> A1["2 + 2 = 4"]
         C --> A2["Add hot water to dry<br/>oatmeal."]
         C --> A3["The Moon is about<br/>384,400 KM away."]
     end
+    S1 ~~~ S2 ~~~ S3
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 And then once we have all these different outputs, we're going to feed them through our grader.
 
@@ -154,15 +165,30 @@ So now the last thing we really have to do here is take the input and the result
 <!-- diagram from video at 06:27 -->
 ```mermaid
 flowchart LR
-    S1["Draft a Prompt"] --> S2["Create an<br/>Eval Dataset"] --> S3["Feed Through<br/>Claude"] --> S4
-    subgraph S4["Feed Through a Grader"]
-        G1["Question:<br/>What's 2+2?<br/>Answer:<br/>2 + 2 = 4"] --> G["Grader"]
-        G2["Question:<br/>How do I make<br/>oatmeal?<br/>Answer:<br/>Add hot water to dry<br/>oatmeal."] --> G
-        G3["Question:<br/>How far away is the<br/>Moon?<br/>Answer:<br/>The Moon is about<br/>384,400 KM away."] --> G
-        G --> R1["10"]
-        G --> R2["4"]
-        G --> R3["9"]
+    subgraph S1["Draft a Prompt"]
+        P["prompt = f#quot;#quot;#quot;<br/>Please answer the user's question:<br/>{question}<br/>#quot;#quot;#quot;"]
     end
+    subgraph S2["Create an Eval Dataset"]
+        Q0["Question"]
+        Q1["What's 2+2?"]
+        Q2["How do I make oatmeal?"]
+        Q3["How far away is the Moon?"]
+    end
+    subgraph S3["Feed Through Claude"]
+        R0["Responses"]
+        R1["2 + 2 = 4"]
+        R2["Add hot water to dry oatmeal."]
+        R3["The Moon is about 384,400 KM away."]
+    end
+    subgraph S4["Feed Through a Grader"]
+        G1["Question:<br/>What's 2+2?<br/>Answer:<br/>2 + 2 = 4"] --> GR["Grader"]
+        G2["Question:<br/>How do I make oatmeal?<br/>Answer:<br/>Add hot water to dry oatmeal."] --> GR
+        G3["Question:<br/>How far away is the Moon?<br/>Answer:<br/>The Moon is about 384,400 KM away."] --> GR
+        GR --> N1["10"]
+        GR --> N2["4"]
+        GR --> N3["9"]
+    end
+    S1 ~~~ S2 ~~~ S3 ~~~ S4
 ```
 
 So this finally is the time where we're going to start to learn about graders.

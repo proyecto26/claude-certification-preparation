@@ -4,6 +4,8 @@
 
 ### Video: MCP clients
 
+The purpose of the client is to provide a means of communication between your server and a MCP server. This client is going to be your access point to all the tools implemented by that server.
+
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart LR
@@ -26,7 +28,7 @@ flowchart LR
     S2 --> O2["Outside Service"]
 ```
 
-The purpose of the client is to provide a means of communication between your server and a MCP server. This client is going to be your access point to all the tools implemented by that server. Now MCP is transport agnostic.
+Now MCP is transport agnostic.
 
 <!-- diagram from video at 00:14 -->
 ```mermaid

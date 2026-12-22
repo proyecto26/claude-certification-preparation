@@ -4,7 +4,7 @@ Index only: lesson order follows the site map, with a link to each page on acade
 
 ## building-with-the-claude-api (68 lessons)
 
-Status: saved 2026-12-17, 67 lessons (final assessment skipped; the 7 in-course quizzes are not in the site map); transcripts from Whisper; on-screen visuals audited for all 66 videos (9 MCP videos reuse the audit of introduction-to-model-context-protocol); no interactive widgets
+Status: saved 2026-12-17, 67 lessons (final assessment skipped; the 7 in-course quizzes are not in the site map); transcripts from Whisper, except lessons 50 and 51, whose text is reused from introduction-to-model-context-protocol and has not been compared with the audio again; on-screen visuals audited for all 66 videos (9 MCP videos reuse the audit of introduction-to-model-context-protocol); no interactive widgets; the on-screen notes of lesson 51 ("The server inspector") were rebuilt from the finished lesson and have no frames left to check them against
 
 Course page: https://academy.claude.com/courses/building-with-the-claude-api
 
@@ -110,7 +110,7 @@ Course page: https://academy.claude.com/courses/introduction-to-evals
 
 ## claude-with-amazon-bedrock (66 lessons)
 
-Status: saved 2026-12-18, 65 lessons (final assessment quiz skipped); transcripts from Whisper; on-screen visuals placed for 31 of 65 videos (9 audited from frames, the rest reuse the audit of the same video in building-with-the-claude-api); on-screen visuals not reviewed yet for 34 videos (lessons 01-06, 08, 09, 12, 14, 15, 21-25, 30-32, 37, 40-43, 47, 50, 51, 53, 56, 61-65)
+Status: saved 2026-12-18, 65 lessons (final assessment quiz skipped); transcripts from Whisper, except lesson 52, whose text is reused from introduction-to-model-context-protocol and has not been compared with the audio again; on-screen visuals placed for 31 of 65 videos (9 audited from frames, 21 reuse the audit of the same video in building-with-the-claude-api, 1 reuses the audit in introduction-to-model-context-protocol); on-screen visuals not reviewed yet for 34 videos (lessons 01-06, 08, 09, 12, 14, 15, 21-25, 30-32, 37, 40-43, 47, 50, 51, 53, 56, 61-65); the on-screen notes of lesson 52 ("The server inspector") were rebuilt from the finished lesson and have no frames left to check them against
 
 Course page: https://academy.claude.com/courses/claude-with-amazon-bedrock
 
@@ -183,7 +183,7 @@ Course page: https://academy.claude.com/courses/claude-with-amazon-bedrock
 
 ## claude-with-google-cloud-s-vertex-ai (67 lessons)
 
-Status: saved 2026-12-18, 66 lessons (final assessment quiz skipped); transcripts from Whisper; on-screen visuals placed for 53 of 65 videos (reusing the audit of the same video in building-with-the-claude-api); on-screen visuals not reviewed yet for 12 videos (lessons 01, 03, 08, 30, 31, 36, 38, 41, 42, 46, 47, 48)
+Status: saved 2026-12-18, 66 lessons (final assessment quiz skipped); transcripts from Whisper, except lessons 52 and 53, whose text is reused from introduction-to-model-context-protocol and has not been compared with the audio again; on-screen visuals placed for 53 of 65 videos (reusing the audit of the same video in building-with-the-claude-api); on-screen visuals not reviewed yet for 12 videos (lessons 01, 03, 08, 30, 31, 36, 38, 41, 42, 46, 47, 48); the on-screen notes of lesson 53 ("The server inspector") were rebuilt from the finished lesson and have no frames left to check them against
 
 Course page: https://academy.claude.com/courses/claude-with-google-cloud-s-vertex-ai
 

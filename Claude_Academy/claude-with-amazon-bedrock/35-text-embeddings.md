@@ -9,6 +9,7 @@ After extracting some number of text chunks out of a source document, the next s
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart LR
+    HD["Break the document up into many chunks. Put chunks relevant to the user’s question in the prompt."]
     subgraph Q["User’s Question"]
         QT["How many bugs did engineers fix this year?"]
     end
@@ -17,9 +18,9 @@ flowchart LR
         C2["## Section 1: Medical Research<br/>This year saw significant strides in our understanding of XDR-47, a “bug” we have not seen before."]
         C3["## Section 2: Software Engineering<br/>This division dedicated significant effort to studying various infection vectors in our distributed systems"]
     end
-    P["Answer the user's question about the financial document.<br/>&lt;user_question&gt;<br/>{user_question}<br/>&lt;/user_question&gt;<br/>&lt;report&gt;<br/>&lt;/report&gt;"]
+    P["#quot;#quot;#quot;<br/>Answer the user's question about the financial document.<br/>&lt;user_question&gt;<br/>{user_question}<br/>&lt;/user_question&gt;<br/>&lt;report&gt;<br/>&lt;/report&gt;<br/>#quot;#quot;#quot;"]
     Q --> P
-    C2 --> P
+    C --> P
 ```
 
 Now, this process of finding some number of text chunks that are related to the user's question, oh, there's a lot of complexity hidden there. But when we really think about it, this truly is a search problem.
@@ -148,8 +149,6 @@ So these are our individual embedding values.
 If you scroll down a little bit, you can see the list goes on for quite a while. By default, you're going to get back a list of embeddings that is 1024 elements long. So as you can see, generating embeddings is super easy and straightforward.
 
 There's truly not a lot of complexity here. So the real question that we need to understand is not really so much how do we generate an embedding, so much as it is what do embeddings do for us? And how are they useful during the RAG pipeline? Remember, we got into this entire topic when we started talking about semantic search.
-
-So we're going to take a quick pause right here. We're going to come back in just a moment, and we're going to outline the entire RAG pipeline in greater detail, and I'm going to show you where embeddings really fit into the entire process and why this idea of having a mathematical or numerical representation of some chunk of text is useful at all.
 
 ### Lesson notes
 

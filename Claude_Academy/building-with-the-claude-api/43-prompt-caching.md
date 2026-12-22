@@ -14,8 +14,7 @@ To help you understand how prompt caching works, we're going to walk through wha
 ```mermaid
 flowchart LR
     T["This is what usually<br/>happens during a request"]
-    OS["Our Server"] --> UM["User Message<br/>Summarize this long text:<br/>#lt;text#gt;"]
-    UM --> C["Claude"]
+    OS["Our Server"] -->|"User Message<br/>Summarize this long text:<br/>#lt;text#gt;"| C["Claude"]
 ```
 
 Now we've already spoken a little bit about normal requests in the entire flow, but don't worry, this time I'm going to add in a little bit of detail on what happens inside of Claude itself. As usual, everything begins with us sending a message off to Claude. And when Claude receives this message before actually generating any output text at all, it does a tremendous amount of work on the input message.
@@ -161,7 +160,7 @@ Then if we ever make a follow-up request and we include the exact same input use
 
 And I saved the work of all the analysis around that particular message. So rather than reanalyze the message again, it could reuse all the work that it did previously. And hopefully this would dramatically speed up the process of generating some amount of text. Because again, we are reusing some work that we had already done.
 
-This idea of saving some work from a request to be used later on is exactly what prompt caching is all about. So let's come back in just a moment and we're going to walk through some of the implementation details of prompt caching and really understand how it is implemented by Claude.
+This idea of saving some work from a request to be used later on is exactly what prompt caching is all about.
 
 <!-- diagram from video at 03:35 -->
 *(on screen at 03:35: summary slide "Prompt Caching", shown for the last second of the video; bullets on the left, with the words set in bold or italics on the slide marked the same way here)*
@@ -191,7 +190,6 @@ flowchart LR
     end
     K2["Cache"]
 ```
-
 
 ### Lesson notes
 

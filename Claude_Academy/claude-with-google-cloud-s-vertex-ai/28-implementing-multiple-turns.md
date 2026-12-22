@@ -222,11 +222,11 @@ So this is the start to our run tools function. So we've at least got kind of an
 
 So now we're going to add in two quick improvements to this function. First, we're going to add in a little bit better error handling. So we are currently always saying that there is no error. That's definitely not accurate.
 
-There might be a scenario where we run into some kind of error when we are running our tool function. So I'm going to immediately make a small improvement here to capture any error that might occur as we run our tool. To do so, I'm going to wrap that with a try. Accept statement.
+There might be a scenario where we run into some kind of error when we are running our tool function. So I'm going to immediately make a small improvement here to capture any error that might occur as we run our tool. To do so, I'm going to wrap that with a try, except statement.
 
-I'm going to fix my indentation like so. And then if I get down into the accept statement down here, I still want to put together a tool result block and add it into this list. But now I want to have an is error of true. And I probably want to take the error message and put it into the content field right here.
+I'm going to fix my indentation like so. And then if I get down into the except statement down here, I still want to put together a tool result block and add it into this list. But now I want to have an is error of true. And I probably want to take the error message and put it into the content field right here.
 
-So that Claude gets some better understanding of what error just occurred. So I'm going to copy tool result block right here, paste it down inside of the accept statement. I'm going to change is error to true. And then for content, I'm going to put in an F string where I put an error with E.
+So that Claude gets some better understanding of what error just occurred. So I'm going to copy tool result block right here, paste it down inside of the except statement. I'm going to change is error to true. And then for content, I'm going to put in an F string where I put an error with E.
 
 <!-- diagram from video at 10:52 -->
 *(on screen at 10:52: the `try` / `except` of the page block "import json" below, but still inside the `if` and still calling the tool function directly; only these lines differ)*
@@ -274,7 +274,7 @@ So now with this approach, if we ever add in additional tools, we can just put i
 
 So we are going to very shortly come back to run tool and add in some additional tools in just a little bit. All right. So now to make use of that function, I'll come back down here. I'm going to indent that block right there.
 
-So the try the accept and the tool results. I'm going to remove the if statement and then replace get current date time right here with run tool. And I'm going to pass into it our tool request dot name and tool request dot input.
+So the try the except and the tool results. I'm going to remove the if statement and then replace get current date time right here with run tool. And I'm going to pass into it our tool request dot name and tool request dot input.
 
 <!-- visual at 12:44 skipped: code illustration, same code as the page block "import json def run_tools(message):" under "Error Handling" below -->
 

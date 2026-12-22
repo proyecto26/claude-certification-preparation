@@ -66,7 +66,7 @@ Secondly, if we provide a system prompt, I want to cache that as well.
 
 Remember that we can have multiple different cache breakpoints inside of a single request. So if we end up passing both a system prompt and a list of tools, we're going to set two different cache breakpoints. Let's first take care of caching our list of tools.
 
-Now to do so, remember we need to modify the very last tool schema that we pass into clod. We need to, in particular, add on that cache control field. So we could do something like this. We could just say tools, negative one, and then set a cache control field on it of type ephemeral, like so.
+Now to do so, remember we need to modify the very last tool schema that we pass into Claude. We need to, in particular, add on that cache control field. So we could do something like this. We could just say tools, negative one, and then set a cache control field on it of type ephemeral, like so.
 
 <!-- diagram from video at 01:33 -->
 *(on screen at 01:33: the first TODO comment replaced by a line that changes the last tool schema in place, the version the narrator then replaces)*

@@ -199,11 +199,11 @@ That's what we just discussed. So it's this thing right here. Inside of this too
 
 All right. So back inside of my notebook, I'm going to get my list of messages. I'm going to append in a new message that has a role of user and then a content list that will contain just one block. It's going to have a tool result block.
 
-So we'll give it a type of tool underscore results, a tool use ID that matches the ID of this tool use block right here. To get access to that ID right there, we will refer to response content one dot ID. And when I put that in, I'm going to once again, get a type air. Remember we are totally okay with type areas for right now.
+So we'll give it a type of tool underscore results, a tool use ID that matches the ID of this tool use block right here. To get access to that ID right there, we will refer to response content one dot ID. And when I put that in, I'm going to once again, get a type error. Remember we are totally okay with type errors for right now.
 
 We're going to ignore it and we'll fix it up very shortly. I'll then add in some content. So that's going to be the result of calling my function right here. So I'm going to assign the results of calling get current date time to how about just result.
 
-I'm going to rerun that. And then I'll refer to content result. And then finally, when we ran this function, there was no air. So I will put in is air false, not strictly necessary because that is the default, but I'll put it in there anyways.
+I'm going to rerun that. And then I'll refer to content result. And then finally, when we ran this function, there was no error. So I will put in is error false, not strictly necessary because that is the default, but I'll put it in there anyways.
 
 <!-- diagram from video at 06:42 -->
 *(on screen at 06:42: the two finished notebook cells; the page code below uses `tool_use.id` and a literal time string instead)*

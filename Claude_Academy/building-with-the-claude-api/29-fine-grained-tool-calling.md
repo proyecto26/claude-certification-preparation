@@ -7,20 +7,28 @@
 You'll recall that we discussed streaming from the API earlier. Streaming allows us to give users a better idea of what's going on in our app. So whenever we have streaming enabled and we make a request off to Claude, we're going to get back some initial response, and then we'll receive a series of different events, and each event will have some additional piece of text that we might want to display to the user.
 
 <!-- diagram from video at 00:00 -->
-*(on screen at 00:00: slide "With streaming enabled"; on the left a chat window mock-up with the bubbles "You: What is quantum computing?" and "AI: ...", an empty input field and a "Send" button; each of the three "event" arrows continues, without a label, from "Our Server" to the chat window)*
+*(on screen at 00:00: slide "With streaming enabled"; the left box is a chat window mock-up with an empty input field; each of the three "event" arrows continues, without a label, from "Our Server" to the chat window)*
 
 ```mermaid
-sequenceDiagram
-    participant U as You
-    participant S as Our Server
-    participant C as Claude
-    U->>S: What is quantum computing?
-    S->>C: User Message
-    C->>S: Initial Response
-    C->>S: Quantum (event)
-    C->>S: computing (event)
-    C->>S: is... (event)
-    Note over S,C: All of these events are parts of a single request
+flowchart LR
+    T["With streaming enabled"]
+    subgraph APP[" "]
+        Y["You<br/>What is quantum<br/>computing?"]
+        AI["AI<br/>..."]
+        SEND["Send"]
+    end
+    OS["Our Server"]
+    C["Claude"]
+    APP -->|"What is quantum<br/>computing?"| OS
+    OS -->|"User Message"| C
+    C -->|"Initial Response"| OS
+    C -->|"Quantum<br/>event"| OS
+    C -->|"computing<br/>event"| OS
+    C -->|"is...<br/>event"| OS
+    OS --> APP
+    OS --> APP
+    OS --> APP
+    N["All of these events are<br/>parts of a single request"]
 ```
 
 You might recall that there are many different types of events that we might need to handle inside of our application, and a very common one that we need to be on the lookout for is content block delta.
@@ -377,10 +385,10 @@ flowchart LR
         J --> V
     end
     OS -- "Tool Schema: save_article_schema<br/>User Message: Generate and save an article<br/>about computer science" --> API
-    V --> S1["{#quot;abstract"] --> OS
-    V --> S2[": #quot;This paper"] --> OS
-    V --> S3["pre"] --> OS
-    V --> S4["sents…#quot;,"] --> OS
+    V -->|"{#quot;abstract"| OS
+    V -->|": #quot;This paper"| OS
+    V -->|"pre"| OS
+    V -->|"sents…#quot;,"| OS
 ```
 
 Note that we do get each individual chunk, not the entire key value pair as one single chunk. If you were to log out all the different chunks that we receive inside of our notebook, you will see that we do in fact receive a ton of different individual chunks.

@@ -4,7 +4,7 @@
 
 ### Video: Code execution and the Files API
 
-And these two features are going to seem a little bit different, just a little bit separate, but it turns out they can be combined together in really interesting ways. So let's get to it.
+And these two features are going to seem a little bit different, just a little bit separate, but it turns out they can be combined together in really interesting ways.
 
 <!-- visual at 00:00 skipped: title card "Code Execution and Files API" on a dark background with the Anthropic wordmark, on screen until the first diagram -->
 

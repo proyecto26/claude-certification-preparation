@@ -238,7 +238,7 @@ Total Message:
 "SecureVault Pro is a fictional database management system that promises to organize your data with unparalleled efficiency while using proprietary quantum encryption algorithms that don't actually exist."
 ```
 
-So we can see the chunks stream in. We are collecting all those chunks together and then eventually printing them out as one total message. Okay.
+So we can see the chunks stream in. We are collecting all those chunks together and then eventually printing them out as one total message.
 
 ### Lesson notes
 

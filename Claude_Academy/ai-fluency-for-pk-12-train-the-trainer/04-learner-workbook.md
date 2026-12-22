@@ -22,6 +22,8 @@ Three guardrails
 2. **Use your district’s approved tool.** Check what is allowed before you begin.
 3. **Never enter anything that identifies a student.** No names, IDs, or personal details, ever.
 
+*(interactive: all states captured from the page)*
+
 Warm up
 
 Have you ever...?
@@ -40,6 +42,12 @@ Wanted to use AI but did not know where to start
 
 One AI moment I want to get better at
 
+#### Warm up — "One AI moment I want to get better at" — input placeholder
+
+Type here...
+
+#### The 4Ds at a glance (as shown on the page)
+
 The 4D Framework
 
 The 4Ds at a glance
@@ -48,11 +56,11 @@ Two loops. The inner loop is how you work with AI. The outer loop is whether, an
 
 Description
 
-Role, Task, Context, Format, Constraint.
+Tell AI what you need. A strong prompt has five parts: Role, Task, Context, Format, Constraint.
 
 Discernment
 
-CHECK
+Judge what comes back. Run CHECK: Correct, Human, Equitable, Curriculum-aligned, Kid-safe.
 
 Delegation
 
@@ -62,6 +70,8 @@ Diligence
 
 Own whatever comes out. Verify it, and disclose where it matters. Your name is on it.
 
+#### Activity 1 · Inner loop — Describe it, then CHECK it (as shown on the page)
+
 Activity 1 · Inner loop
 
 Describe it, then CHECK it
@@ -69,6 +79,8 @@ Describe it, then CHECK it
 Pick a real, low-stakes task. Build a strong prompt, try it in your approved tool, then judge the result.
 
 The task
+
+Input placeholder: e.g., a first-draft rubric for a 5th-grade essay
 
 Role (who should AI be?)
 
@@ -84,19 +96,35 @@ Now run CHECK on the output
 
 C
 
+Correct
+
 H
+
+Human
 
 E
 
+Equitable
+
 C
+
+Curriculum-aligned
 
 K
 
+Kid-safe
+
 What would you change before using it?
+
+Input placeholder: Type here...
+
+#### Activity 2 · Outer loop — The delegation matrix (as shown on the page)
 
 Activity 2 · Outer loop
 
 The delegation matrix
+
+Sort each task by impact and AI risk. Tap a task to select it, then tap the box where it belongs. Tap a placed task to pick it up again.
 
 impact
 
@@ -158,109 +186,7 @@ Download as HTML
 
 Download as PDF
 
-*(interactive: all states captured from the page)*
-
-#### The 4Ds at a glance (as shown on the page)
-
-The 4D Framework
-
-The 4Ds at a glance
-
-Two loops. The inner loop is how you work with AI. The outer loop is whether, and how much, you should.
-
-Description
-
-Tell AI what you need. A strong prompt has five parts: Role, Task, Context, Format, Constraint.
-
-Discernment
-
-Judge what comes back. Run CHECK: Correct, Human, Equitable, Curriculum-aligned, Kid-safe.
-
-Delegation
-
-Decide what to hand to AI, and what to keep because doing the work is the point.
-
-Diligence
-
-Own whatever comes out. Verify it, and disclose where it matters. Your name is on it.
-
-#### Activity 1 · Inner loop — Describe it, then CHECK it (as shown on the page)
-
-Activity 1 · Inner loop
-
-Describe it, then CHECK it
-
-Pick a real, low-stakes task. Build a strong prompt, try it in your approved tool, then judge the result.
-
-The task
-
-Input placeholder: e.g., a first-draft rubric for a 5th-grade essay
-
-Role (who should AI be?)
-
-Task (what should it do?)
-
-Context (what should it know?)
-
-Format (what should it look like?)
-
-Constraint (what are the limits?)
-
-Now run CHECK on the output
-
-Correct
-
-Human
-
-Equitable
-
-Curriculum-aligned
-
-Kid-safe
-
-What would you change before using it?
-
-Input placeholder: Type here...
-
-#### Activity 2 · Outer loop — The delegation matrix (as shown on the page)
-
-Activity 2 · Outer loop
-
-The delegation matrix
-
-Sort each task by impact and AI risk. Tap a task to select it, then tap the box where it belongs. Tap a placed task to pick it up again.
-
-Writing a first-draft rubric
-
-Drafting a classroom newsletter
-
-Identifying students who need extra support
-
-Giving feedback on an essay draft
-
-Building relationships with students
-
-Planning a hard conversation
-
-Delegate fully
-
-High impact, low AI risk
-
-Delegate with review
-
-High impact, high AI risk
-
-Delegate occasionally
-
-Low impact, low AI risk
-
-Keep human
-
-Low impact, high AI risk
-
-#### Warm up — "One AI moment I want to get better at" — input placeholder
-
-Type here...
+That's the full Train the Trainer kit: the deck, the facilitator guide, and the learner workbook. Take them back to your building, adapt them to your room, and lead your colleagues through the 4D Framework, delivered in your voice. Revisit **AI Fluency for pK-12 Educators** any time to keep deepening your own practice.
 
 ##### Acknowledgments and license
 

@@ -220,7 +220,7 @@ There is one last feature here that I want to show you. Now, as I've mentioned, 
 Let me show you how we can collect all these different events and present them all assembled together inside of one single final message. I'm going to replace this print statement right here with a pass, just so we don't have any printing there. And then after it, I'll do a stream dot get final message.
 
 <!-- diagram from video at 08:12 -->
-*(on screen at 08:12: the same cell edited. Unlike the page block under "Getting the Complete Message" below, the print call is commented out instead of replaced by a comment, and get_final_message() is called after the with block and not assigned to a variable; the changed end of the cell)*
+*(on screen at 08:12: the same cell edited. Unlike the page block under "Getting the Final Message" below, the print call is commented out instead of removed, and get_final_message() is called after the with block and not assigned to a variable; the changed end of the cell)*
 
 ```python
     for text in stream.text_stream:

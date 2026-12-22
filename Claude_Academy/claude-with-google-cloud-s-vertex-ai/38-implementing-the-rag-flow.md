@@ -28,7 +28,7 @@ And because each chunk here is really, really large, I'm going to print out just
 
 So it's point seven, one, and the next closest chunk is at point seven, two, and that was the methodology section. So these were the two chunks that were found most relevant for the user query that we just submitted. All right. So that is our entire rag workflow.
 
-Now, all this works, but there is one or two scenarios where everything doesn't quite work as expected. So there are still a couple of improvements that we could add into our workflow. And let's start to discuss those in just a moment.
+Now, all this works, but there is one or two scenarios where everything doesn't quite work as expected. So there are still a couple of improvements that we could add into our workflow.
 
 ### Lesson notes
 
@@ -116,8 +116,6 @@ The lower the distance score, the more similar the content is to our query. Both
 You might wonder why we store the original text alongside each embedding. The reason is practical: embeddings are just arrays of numbers that have no direct meaning to humans. When our search returns the most similar embeddings, we need the actual text content to understand what was found and to use it in generating responses.
 
 Some implementations store just an ID that points back to the original text, but for simplicity, we're storing the content directly with each vector.
-
-
 
 ### Downloads
 

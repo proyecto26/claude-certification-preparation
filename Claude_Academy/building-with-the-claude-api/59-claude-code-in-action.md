@@ -292,9 +292,11 @@ So, let me show you how. Think of Claude code as being an effort multiplier.
 ```mermaid
 flowchart LR
     T["Common Workflows<br/>Claude is an effort multiplier."]
-    A["Feed context into Claude<br/>Find files that are relevant to a feature that you want to build"] --> B["Tell Claude to plan a solution<br/>Consider telling Claude specifically to not write any code."]
-    B --> C["Ask Claude to implement the solution<br/>Claude will write code based upon the context and thinking that it already completed"]
+    A["Feed context into Claude<br/>Find files that are relevant to a feature that you want to build"] ~~~ B["Tell Claude to plan a solution<br/>Consider telling Claude specifically to not write any code."]
+    B ~~~ C["Ask Claude to implement the solution<br/>Claude will write code based upon the context and thinking that it already completed"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 If you put a little effort into how you direct Claude, you will get back significantly better results. I'm going to show you two different workflows.
 
@@ -536,10 +538,12 @@ Now I am back to a clean slate where I don't have anything related to that new f
 ```mermaid
 flowchart LR
     T["Test Driven Development Workflow"]
-    A["Feed context into Claude<br/>Find files that are relevant to a feature that you want to build"] --> B["Ask Claude to think of some test cases for your new feature<br/>Tell Claude to not write any code yet"]
-    B --> C["Ask Claude to implement those tests<br/>Only select tests that look relevant to your feature"]
-    C --> D["Ask Claude to write code that passes the tests<br/>Claude will iterate on a solution until the tests pass"]
+    A["Feed context into Claude<br/>Find files that are relevant to a feature that you want to build"] ~~~ B["Ask Claude to think of some test cases for your new feature<br/>Tell Claude to not write any code yet"]
+    B ~~~ C["Ask Claude to implement those tests<br/>Only select tests that look relevant to your feature"]
+    C ~~~ D["Ask Claude to write code that passes the tests<br/>Claude will iterate on a solution until the tests pass"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 Again, this requires some more effort from you up front, but it dramatically increases Claude's effectiveness. With this workflow, we will again ask Claude to take a look at some relevant context.
 

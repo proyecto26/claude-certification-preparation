@@ -232,7 +232,7 @@ This technique works by:
 1. The user message tells Claude what to generate
 2. The prefilled assistant message makes Claude think it already started a markdown code block
 3. Claude continues by writing just the JSON content
-4. When Claude tries to close the code block with `````, the stop sequence immediately ends generation
+4. When Claude tries to close the code block with ```` ``` ````, the stop sequence immediately ends generation
 
 ![A stop sequence and a prefilled assistant message that opens a json block make Claude write only the JSON, not a description.](images/d46178d7619b.png)
 

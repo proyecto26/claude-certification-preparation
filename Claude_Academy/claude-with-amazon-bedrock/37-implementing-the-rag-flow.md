@@ -34,7 +34,7 @@ We also see the cosine distance here. So it's 0.71. And the next closest chunk i
 
 So these were the two chunks that were found most relevant for the user query that we just submitted. All right. So that is our entire RAG workflow. Now, all this works, but there is one or two scenarios where everything doesn't quite work as expected.
 
-So there are still a couple of improvements that we could add into our workflow. And let's start to discuss those in just a moment. .
+So there are still a couple of improvements that we could add into our workflow.
 
 ### Lesson notes
 

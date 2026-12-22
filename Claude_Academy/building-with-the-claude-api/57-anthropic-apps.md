@@ -12,11 +12,13 @@ They are Claude Code and Computer Use.
 ```mermaid
 flowchart LR
     T["Our Plan"]
-    A["Claude Code"] --> B["Computer Use"] --> C["Agents!"]
+    A["Claude Code"] ~~~ B["Computer Use"] ~~~ C["Agents!"]
     A ~~~ A1["Investigate Claude Code<br/>Agentic coding assistant made by Anthropic<br/>Runs in the terminal<br/>Edit files, fix bugs, answer questions, etc."]
     B ~~~ B1["Investigate Claude’s Computer Use<br/>Set of tools that allow Claude to interact with a desktop computer environment<br/>Access websites, interact with apps, etc"]
     C ~~~ C1["Investigate Agents<br/>What makes Claude Code and Computer Use successful?"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 Claude Code is a terminal-based coding assistant. I'm going to help you go through the setup process, and then we're going to use Claude Code on a very small sample project to understand exactly how it works. After that, we're going to take a look at Computer Use.
 

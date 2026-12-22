@@ -141,6 +141,7 @@ And then because it's also talking about company, and again, software engineerin
 <!-- diagram from video at 04:11 -->
 ```mermaid
 flowchart LR
+    B["Chunk source text<br/>Generate embeddings<br/>Store embeddings in vector database<br/>Embed user query, find closest embeddings"]
     L1["How much the text talks about the medical field"] --> E
     L2["How much the text talks about software eng."] --> E
     E["[0.1, 0.89]<br/>‘Company’ kind of medicine related, but focused on software"]
@@ -159,6 +160,7 @@ We're going to feed it into the vector database and say, please search through a
 <!-- diagram from video at 04:14 -->
 ```mermaid
 flowchart LR
+    B["Chunk source text<br/>Generate embeddings<br/>Store embeddings in vector database<br/>Embed user query, find closest embeddings"]
     U["[0.1, 0.89]<br/>User query"] -->|"Please give us the vector that is “closest” to this one"| V["Vector Database"]
     V --> R["[0.295, 0.955]<br/>‘Section 2: Software Engineering...’"]
 ```
@@ -226,8 +228,6 @@ flowchart LR
 ```
 
 We then take that prompt and send it off to Claude. And that's the entire process in great, great detail.
-
-So now that we understand everything from start to finish with all the kind of tech behind the scenes going on and even some of the math, let's start to implement this inside of a notebook in just a moment.
 
 ### Lesson notes
 
@@ -328,8 +328,6 @@ How many bugs did engineers fix this year?
 This division dedicated significant effort to studying various infection vectors in our distributed systems
 </report>
 ```
-
-
 
 And that's the complete RAG pipeline! The system successfully found the most relevant context for the user's software engineering question and provided it to Claude for generating an informed response.
 

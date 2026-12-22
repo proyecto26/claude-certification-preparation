@@ -22,7 +22,7 @@ Maybe we could say that whenever we make an initial request off to Claude and Cl
 
 And I saved the work of all the analysis around that particular message. So rather than reanalyze the message again, it could reuse all the work that it did previously. And hopefully this would dramatically speed up the process of generating some amount of text. Because again, we are reusing some work that we had already done.
 
-This idea of saving some work from a request to be used later on is exactly what prompt caching is all about. So let's come back in just a moment and we're going to walk through some of the implementation details of prompt caching and really understand how it is implemented by Claude.
+This idea of saving some work from a request to be used later on is exactly what prompt caching is all about.
 
 ### Lesson notes
 

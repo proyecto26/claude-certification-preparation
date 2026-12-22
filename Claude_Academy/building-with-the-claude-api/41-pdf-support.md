@@ -4,7 +4,7 @@
 
 ### Video: PDF support
 
-Besides images, Claude can also read content directly out of a PDF file. I'm going to show you how you do that in this video.
+Besides images, Claude can also read content directly out of a PDF file.
 
 <!-- diagram from video at 00:00 -->
 *(on screen at 00:00: notebook `002_images.ipynb`, the cell from the previous lesson that reads an image; it has the same shape as the page block "Setting Up PDF Processing" below, and these are the lines that still differ from it)*

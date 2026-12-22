@@ -4,8 +4,6 @@
 
 ### Video: Text chunking strategies
 
-Inside of this video and the next couple of videos, we're going to start to implement our own custom RAG workflow inside of a series of different notebooks. We're going to first focus on just making the most simple, basic RAG setup we can possibly make, and then we're going to add in some additional steps over time.
-
 <!-- diagram from video at 00:00 -->
 *(on screen at 00:00: slide "How We’ll Learn Retrieval Augmented Generation", two bullets on the left; on the right five boxes stacked next to one long downward arrow, listed here top to bottom)*
 
@@ -33,7 +31,7 @@ flowchart LR
         C5["Key Performance Indicators"]
         C6["Market Data"]
     end
-    Q --> P["Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>{financial_document}<br/>#lt;/financial_document#gt;"]
+    Q --> P["#quot;#quot;#quot;<br/>Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>{financial_document}<br/>#lt;/financial_document#gt;<br/>#quot;#quot;#quot;"]
     C --> P
 ```
 
@@ -498,7 +496,7 @@ Crucial developments were also seen in **Scientific Experimentation**, where nov
 And now we can see that the first chunk is not going to contain a lot of useful information, but everything after that is really, really strong because we are getting exactly a single section each time. I get just the executive summary and then the table of contents and then section one, section two, section three, and so on.
 
 <!-- diagram from video at 12:07 -->
-*(on screen at 12:07: the output scrolled down to the third chunk; after item 11 the output shows a line "...")*
+*(on screen at 12:07: the output scrolled down to the third chunk; after item 11 the output shows a line "...", and further down the output ends with the notice "Output is truncated.")*
 
 ```text
 ----

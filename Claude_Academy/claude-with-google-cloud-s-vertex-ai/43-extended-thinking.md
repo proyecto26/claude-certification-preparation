@@ -167,7 +167,7 @@ And now I've got a pretty big buffer. This means that I can generate a response 
 So I'll scroll down a little bit and down here. I'll say if thinking is enabled, then I want to add in a new key to my params dictionary, specifically thinking. This is going to be a nested dictionary with a type of enabled and a budget tokens of whatever we passed in as the thinking budget.
 
 <!-- diagram from video at 04:55 -->
-*(on screen at 04:55: the new `if thinking:` block typed between the params dictionary and `if tools:`; same code as the page block "if thinking:" below, except that it has no `params["max_tokens"] = thinking_budget + 1000` line, because max_tokens was set to 4000 above, and that `"budget_tokens": thinking_budget,` ends with a comma; the rest of the function below it is unchanged, as shown here)*
+*(on screen at 04:55: the new `if thinking:` block typed between the params dictionary and `if tools:`; same code as the page block "if thinking:" below, except that it has no `params["max_tokens"] = thinking_budget + 3000` line, because max_tokens was set to 4000 above, and that `"budget_tokens": thinking_budget,` ends with a comma; the rest of the function below it is unchanged, as shown here)*
 
 ```python
     if tools:

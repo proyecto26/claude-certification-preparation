@@ -45,8 +45,10 @@ So this entire object you see on the right-hand side, this is not technically a 
 <!-- diagram from video at 00:03 -->
 ```mermaid
 flowchart LR
-    S1["Write a tool function"] --> S2["Write a JSON<br/>Schema"] --> S3["Call Claude with<br/>JSON Schema"] --> S4["Run Tool"] --> S5["Add Tool Result and<br/>call Claude again"]
+    S1["Write a tool function"] ~~~ S2["Write a JSON<br/>Schema"] ~~~ S3["Call Claude with<br/>JSON Schema"] ~~~ S4["Run Tool"] ~~~ S5["Add Tool Result and<br/>call Claude again"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 Instead, at the very top, there is a name and a description. And I'll tell you what those are about in just a little bit. Underneath that, there is a key of input schema.
 
@@ -103,7 +105,7 @@ def get_current_datetime(date_format="%Y-%m-%d %H:%M:%S"):
 Claude is then going to respond with probably a very strong JSON schema spec.
 
 <!-- diagram from video at 03:36 -->
-*(on screen at 03:36: Claude's answer in the chat, titled "JSON Schema for Date/Time Formatting Tool"; the text before the JSON block is below, the JSON block itself holds the schema of the page block "def get_current_datetime(date_format=..." below, with its two long description strings running off the right edge)*
+*(on screen at 03:36: Claude's answer in the chat, titled "JSON Schema for Date/Time Formatting Tool"; the text before the JSON block is below, the JSON block itself holds the schema of the page block "get_current_datetime_schema = {" below, with its two long description strings running off the right edge)*
 
 ```text
 I'll create a JSON schema specification for the get_current_datetime function following the best practices in the documentation. This will be suitable for tool calling with Claude.
@@ -113,7 +115,7 @@ Here's the JSON schema for your function:
 
 So I'm now going to copy this, take it back over to my editor, and I'm going to paste it in right underneath my existing GetCurrentDateTime function. So we'll say GetCurrentDateTime schema.
 
-<!-- visual at 04:00 skipped: code illustration, same code as the page block "def get_current_datetime(date_format=..." below (the function with get_current_datetime_schema pasted under it; on screen the two long description strings run off the right edge of the editor) -->
+<!-- visual at 04:00 skipped: code illustration, the function `get_current_datetime` given at 03:32 above with the page block "get_current_datetime_schema = {" below pasted under it ( on screen the two long description strings run off the right edge of the editor) -->
 
 Like so. Now as a little naming pattern that I like to use here, I'll give my tool function whatever name I want, and then the schema to match up with it will be underscore schema.
 

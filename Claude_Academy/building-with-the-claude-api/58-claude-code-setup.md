@@ -4,7 +4,7 @@
 
 ### Video: Claude Code setup
 
-Let's take a look at Claude Code. We'll do some setup, learn how it works, and see some advanced use cases. Claude Code is a terminal-based coding assistant.
+Claude Code is a terminal-based coding assistant.
 
 <!-- diagram from video at 00:00 -->
 *(on screen at 00:00: slide "Claude Code", a bullet list next to a mock-up of the Claude Code terminal window)*
@@ -35,12 +35,14 @@ flowchart TB
     S1["Install NodeJS<br/>nodejs.org/en/download<br/>Run ‘npm help’ to see if you already have Node installed"]
     S2["Install Claude Code from your terminal<br/>npm install -g @anthropic-ai/claude-code"]
     S3["Start Claude Code and Login<br/>claude"]
-    S1 --> S2 --> S3
+    S1 ~~~ S2 ~~~ S3
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 We're going to first install a copy of Node.js. You might already have Node installed on your machine. And to figure out whether or not you do, open up your terminal and execute the command npm help. If you see a result come back, that means you probably already have Node installed. Once you have Node installed, you'll do a npm install command that will install Claude Code itself. Once installation is complete, run the command Claude at your terminal. This will prompt you to log in. This will prompt you to log into your Anthropic account. Now a full setup guide can be found at the official Anthropic documentation at docsanthropic.com.
 
-Now I'm going to let you go through this setup process on your own. Again, just these three steps right here. As soon as you are done, we're going to walk through a little project together and see what Claude Code can really do for us.
+Now I'm going to let you go through this setup process on your own. Again, just these three steps right here.
 
 ### Lesson notes
 

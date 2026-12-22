@@ -45,8 +45,10 @@ So this entire object you see on the right-hand side, this is not technically a 
 <!-- diagram from video at 00:03 -->
 ```mermaid
 flowchart LR
-    S1["Write a tool function"] --> S2["Write a JSON<br/>Schema"] --> S3["Call Claude with<br/>JSON Schema"] --> S4["Run Tool"] --> S5["Add Tool Result and<br/>call Claude again"]
+    S1["Write a tool function"] ~~~ S2["Write a JSON<br/>Schema"] ~~~ S3["Call Claude with<br/>JSON Schema"] ~~~ S4["Run Tool"] ~~~ S5["Add Tool Result and<br/>call Claude again"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 Instead, at the very top, there is a name and a description. And I'll tell you what those are about in just a little bit. Underneath that, there is a key of input schema.
 

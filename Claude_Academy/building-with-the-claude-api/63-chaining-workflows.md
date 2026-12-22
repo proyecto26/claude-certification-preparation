@@ -4,7 +4,7 @@
 
 ### Video: Chaining workflows
 
-The next workflow that we're going to take a look at is going to seem a little bit obvious and simple, but trust me, this actually ends up being one of the most useful workflows around, specifically in one particular situation that you're going to run into very often. So let's get to it. Let's change up our application a little bit once again. We'll imagine that we are building a social media marketing tool.
+The next workflow that we're going to take a look at is going to seem a little bit obvious and simple, but trust me, this actually ends up being one of the most useful workflows around, specifically in one particular situation that you're going to run into very often. Let's change up our application a little bit once again. We'll imagine that we are building a social media marketing tool.
 
 <!-- diagram from video at 00:00 -->
 *(on screen at 00:00: browser-window mock-up titled "Social Media Marketing": the text below, an input field with the placeholder "Topic" and a button "Start")*
@@ -67,7 +67,12 @@ So let me walk you through a little scenario. You might not have encountered thi
 Let's imagine that you are making use of Claude to write a article on some given topic.
 
 <!-- diagram from video at 02:21 -->
-*(on screen at 02:21: sequence diagram, one arrow from "Server" to "Claude" carrying a "User Message" with this prompt; the last three constraints are in bold on the slide)*
+*(on screen at 02:21: sequence diagram; the text of the "User Message" is given in full below it; its last three constraints are in bold on the slide)*
+
+```mermaid
+flowchart LR
+    S["Server"] -->|"User Message"| C["Claude"]
+```
 
 ```text
 Write a comprehensive, high-quality article on a particular programming
@@ -100,7 +105,13 @@ You might initially just send in a very simple prompt to Claude and ask it to wr
 It might make excessive use of emojis, which you might not want. And it might use a little bit cliched language all over the place, which again, you might not want. And so over time, as you start to develop this prompt, you might eventually set up a big long list of things that you tell Claude to just not do it all. But inevitably, Claude might eventually, no matter how many times you repeat these items, Claude might give you back a response that seems to somehow always use emojis, mention the fact that it has been written by an AI, and just generally have kind of a cringy, non-professional tone to it.
 
 <!-- diagram from video at 03:06 -->
-*(on screen at 03:06: the same diagram; the first arrow now carries a "User Message" reduced to "<Long Prompt>", and a second arrow from "Claude" back to "Server" carries an "Assistant Message" with this text (emojis as far as they can be read in the frame); the video then switches a few times between this diagram and the long-prompt diagram)*
+*(on screen at 03:06: the same diagram with the answer; the text of the "Assistant Message" is given in full below it (emojis as far as they can be read in the frame); the video then switches a few times between this diagram and the long-prompt diagram)*
+
+```mermaid
+flowchart LR
+    S["Server"] -->|"User Message<br/>&lt;Long Prompt&gt;"| C["Claude"]
+    C -->|"Assistant Message"| S
+```
 
 ```text
 🤖✨ Unleashing the Magic of Python Functions! ✨🐍

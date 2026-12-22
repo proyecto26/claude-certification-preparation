@@ -9,6 +9,7 @@ Before we go any further, I want you to know that I've created a new notebook fo
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart LR
+    HD["Tools We Need"]
     subgraph T1["Get the current date time"]
         B1["Claude needs to know<br/>the current date and<br/>time"]
     end
@@ -61,8 +62,10 @@ Okay, so let's get to it. I've broken down this entire process into several diff
 <!-- diagram from video at 01:18 -->
 ```mermaid
 flowchart LR
-    S1["Write a tool function"] --> S2["Write a JSON<br/>Schema"] --> S3["Call Claude with<br/>JSON Schema"] --> S4["Run Tool"] --> S5["Add Tool Result and<br/>call Claude again"]
+    S1["Write a tool function"] ~~~ S2["Write a JSON<br/>Schema"] ~~~ S3["Call Claude with<br/>JSON Schema"] ~~~ S4["Run Tool"] ~~~ S5["Add Tool Result and<br/>call Claude again"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 A tool function is a plain Python function that is going to be executed automatically at some point in time when Claude decides that it needs to retrieve some extra information in order to help the user in some way.
 
@@ -162,7 +165,7 @@ Cell In[7], line 3
 ValueError: date_format cannot be empty
 ```
 
-Now, to be honest with you, it's kind of unlikely that Claude is going to make this mistake of passing in an empty string here, but at least in the off chance that it does, we are providing some signal back to Claude and we are kind of telling it how it can fix up the error. It can try to call get current date time again and make sure that it passes in a date format that is not empty. Okay.
+Now, to be honest with you, it's kind of unlikely that Claude is going to make this mistake of passing in an empty string here, but at least in the off chance that it does, we are providing some signal back to Claude and we are kind of telling it how it can fix up the error. It can try to call get current date time again and make sure that it passes in a date format that is not empty.
 
 ### Lesson notes
 

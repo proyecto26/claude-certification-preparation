@@ -153,7 +153,7 @@ Average score: 7.94
 
 Now, you probably are not going to see an improvement quite this large.
 
-As a reminder, I'm using a little bit more simple and basic model just so I get some exaggerated returns in these improvements to the prompt. So if you do not see quite a big A jump in quality, that is totally fine. you know.
+As a reminder, I'm using a little bit more simple and basic model just so I get some exaggerated returns in these improvements to the prompt. So if you do not see quite a big a jump in quality, that is totally fine.
 
 ### Lesson notes
 

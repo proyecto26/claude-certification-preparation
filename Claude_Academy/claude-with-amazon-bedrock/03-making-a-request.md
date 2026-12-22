@@ -40,7 +40,7 @@ The structure of these two different message types are always going to be very s
 
 And you might be a little bit curious why there's a list there at all. Why isn't it just some simple text property that tells us whatever we fed into the model or what we got out? The content property is a list because eventually we're going to see that a single message can have many different parts tied to it. For example, we might to send a message into our model that contains both an image and some amount of text as well.
 
-We would encode the image and the text as separate parts inside of this list of content items. We are not going to worry about messages with multiple content parts inside them just yet. I only mention it to help you understand why there's that extra little bit of syntax. Okay, so now that we've made our first request successfully, let's come back in just a moment and go into a little bit more detail.
+We would encode the image and the text as separate parts inside of this list of content items. We are not going to worry about messages with multiple content parts inside them just yet. I only mention it to help you understand why there's that extra little bit of syntax.
 
 ### Lesson notes
 

@@ -26,7 +26,7 @@ Now as a reminder, a grader is going to take in some output coming from our mode
 ```mermaid
 flowchart LR
     subgraph S1["Draft a Prompt"]
-        P["Please answer the user's question:<br/>{question}"]
+        P["prompt = f#quot;#quot;#quot;<br/>Please answer the user's question:<br/>{question}<br/>#quot;#quot;#quot;"]
     end
     subgraph S2["Create an Eval Dataset"]
         Q0["Question"]
@@ -48,6 +48,7 @@ flowchart LR
         GR --> N2["4"]
         GR --> N3["9"]
     end
+    S1 ~~~ S2 ~~~ S3 ~~~ S4
 ```
 
 It can be really anything, but very commonly, very frequently, you're going to see a number output between 1 and 10. Where 10 means that we got a very high quality output, and 1 means we got a very low quality output. Again, that's not a requirement, we don't have to get numbers out of these graders, but it's a very common practice that you're going to see very often. There's three different kinds of graders that we're going to discuss in this video.
@@ -185,7 +186,7 @@ So I will add in some additional keys here. I have score. Oh, I already have sco
 So I don't need that. But I do need reasoning. And that will be reasoning.
 
 <!-- diagram from video at 08:11 -->
-*(on screen at 08:11: editor, the finished `run_test_case` cell: the same statements as the page block under "Integrating Grading into Your Workflow" below. On screen the function keeps its docstring `"""Calls run_prompt, then grades the result"""`, the comment still reads `# TODO - Grading` instead of `# Grade the output`, and there is a trailing comma after `"reasoning": reasoning`)*
+*(on screen at 08:11: editor, the finished `run_test_case` cell: the same statements as the page block under "Integrating Graders into Your Workflow" below. On screen the function keeps its docstring `"""Calls run_prompt, then grades the result"""`, the comment still reads `# TODO - Grading` instead of `# Call the model grader`, and there is a trailing comma after `"reasoning": reasoning`)*
 
 Okay.
 
