@@ -234,7 +234,7 @@ So, I'm going to write in my initial starting prompt here and I'm going to use a
 
 So, the first one will be the height and I'm going to copy paste that just to save a little bit of time and update the keys on each one. So, make sure you have first height and then we want the weight and then our goal and then restrictions.
 
-<!-- visual at 08:20 skipped: code illustration, the `run_prompt` cell with the finished starter prompt: same code as the page block under "Writing Your Initial Prompt" below, with the two comment lines from the empty cell still above the function -->
+<!-- visual at 08:20 skipped: code illustration, the `run_prompt` cell with the finished starter prompt: same code as the page block under "Writing Your Initial Prompt" below, with the two comment lines from the empty cell still above the function; on screen the lines inside the prompt string are indented by four spaces -->
 
 All right. Once we have our starter prompt in here, I'm going to run that cell and then let's do our eval.
 
@@ -242,7 +242,7 @@ So, we can run our eval down here at the very bottom. Now, before we run our eva
 
 It's going to be a string. This string is going to be used during the model grading process. This extra criteria thing just allows you and I as developers to put in some extra criteria that the model should consider whenever it's doing some grading. So, I'm going to say specifically to make sure that the output should include a daily caloric total, a macro nutrient breakdown, and meals with exact foods, portions, and timing.
 
-<!-- visual at 09:18 skipped: code illustration, the `results = evaluator.run_evaluation(...)` cell with the `extra_criteria` string he typed: same code as the page block under "Adding Evaluation Criteria" below -->
+<!-- visual at 09:18 skipped: code illustration, the `results = evaluator.run_evaluation(...)` cell with the `extra_criteria` string he typed: same code as the page block under "Adding Evaluation Criteria" below; on screen the lines inside the `extra_criteria` string are indented by four spaces -->
 
 Again, this is just going to add in a little bit of extra validation or a little bit of extra grading criteria. Alright, so now, let's run our evaluation for the first version of our prompt and see how we're doing. Alright, we get a absolutely terrible score. I get a 2.32.
 

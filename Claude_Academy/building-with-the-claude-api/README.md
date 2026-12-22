@@ -74,7 +74,7 @@ Source: https://academy.claude.com/courses/building-with-the-claude-api
 66. [Environment inspection](66-environment-inspection.md)
 67. [Workflows vs agents](67-workflows-vs-agents.md)
 
-Not included: Final Assessment (`68-final-assessment`).
+Not included: the Final Assessment (`68-final-assessment`) and the seven quizzes inside the course (they are not listed in the site's map and were not captured).
 
 ## Downloads
 

@@ -52,8 +52,6 @@ And then here is our list of messages. So these have been put together ahead of 
 
 So now that we have these messages, we can take them and send them off to bedrock. And hopefully we're going to get back some appropriate kind of response. So once again, the entire idea here behind these prompts we might implement inside of our MCP server is that the prompts we are defining are going to be well-tested, well-evaled, really specialized to one particular use case.
 
-We'll be right back.
-
 ### Lesson notes
 
 MCP servers can define prompts - pre-written, high-quality instructions that clients can use instead of writing their own prompts from scratch. Think of prompts as carefully crafted templates that give better results than what users might write on their own.

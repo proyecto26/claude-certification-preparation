@@ -14,7 +14,7 @@ Prompt caching is used to speed up Claude's response and decrease the cost of te
 ```mermaid
 flowchart LR
     H["This is what usually happens during a request"]
-    OS["Our Server"] --> M["User Message<br/>Summarize this long text: #lt;text#gt;"] --> C["Claude"]
+    OS["Our Server"] -->|"User Message<br/>Summarize this long text: #lt;text#gt;"| C["Claude"]
 ```
 
 So again, this is just a normal request.
@@ -161,7 +161,7 @@ flowchart LR
     end
 ```
 
-So let's come back in just a moment and we're going to walk through some of the implementation details of prompt caching and really understand how it is implemented by Claude.
+*(on screen: to the left of the diagram, the title "Prompt Caching" and five bullets, the same as the bulleted list under "Key Benefits and Limitations" below)*
 
 ### Lesson notes
 

@@ -157,8 +157,11 @@ flowchart TB
         UQ["User’s Question<br/>a INC-2023-Q4-011"] --> TK["a<br/>INC-2023-Q4-011"]
     end
     subgraph ST2["See how often each term occurs across all documents"]
-        C1["A new incident named INC-2023-Q4-011 was found to have large impacts on a portion of our infra."] --> F["Term: a, Frequency: 5<br/>Term: INC-2023-Q4-011, Frequency: 1"]
-        C2["Financial analysis revealed a complex picture. A more dedicated report will be required to get a better idea of the impact."] --> F
+        subgraph DOCS[" "]
+            C1["A new incident named INC-2023-Q4-011 was found to have large impacts on a portion of our infra."]
+            C2["Financial analysis revealed a complex picture. A more dedicated report will be required to get a better idea of the impact."]
+        end
+        DOCS --> F["Term: a, Frequency: 5<br/>Term: INC-2023-Q4-011, Frequency: 1"]
     end
     subgraph ST3["Terms used less frequently are given more importance"]
         I["Term: a, Frequency: 5, Importance: LOW<br/>Term: INC-2023-Q4-011, Frequency: 1, Importance: HIGH"]
@@ -167,8 +170,10 @@ flowchart TB
         C3["A new incident named INC-2023-Q4-011 was found to have large impacts on a portion of our infra."]
         N["Contains more instances of the higher-weighted terms"]
     end
-    ST1 --> ST2 --> ST3 --> ST4
+    ST1 ~~~ ST2 ~~~ ST3 ~~~ ST4
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 Now again, I'm going to give you a high level overview, and I'm going to leave out a couple of smaller steps just to simplify things and make it easier to understand. Everything is going to begin with us receiving a user's query, and let's imagine in this case, they put in a search string like this right here, just A, so the word A, and then incident 2023 Q4 011. In step one, we're going to tokenize the user's query, and that means we're going to break it up into separate chunks.
 

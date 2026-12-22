@@ -160,7 +160,7 @@ It is the model that decided to use some JavaScript tool execution. To implement
 
 And each one is really intended to be used by a different portion of your overall application.
 
-So we've got tools, which are generally going to serve your model resources, which are generally going to serve your app and prompts, which are going to serve your users. And once again, these are high level guidelines. And the only reason I mentioned them is to just give you a sense of when you should use each of these primitives, depending upon what you are trying to put together. Okay.
+So we've got tools, which are generally going to serve your model resources, which are generally going to serve your app and prompts, which are going to serve your users. And once again, these are high level guidelines. And the only reason I mentioned them is to just give you a sense of when you should use each of these primitives, depending upon what you are trying to put together.
 
 ### Lesson notes
 

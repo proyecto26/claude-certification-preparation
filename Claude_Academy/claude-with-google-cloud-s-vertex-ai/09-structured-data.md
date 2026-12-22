@@ -37,13 +37,21 @@ And chances are the user is going to want to see some generated rule just up her
 The point there is that part of the critical user experience here is that we want to show just the JSON for the generated rule and nothing else. So if we instead displayed a response that looks like this, it would definitely not be as helpful for our users.
 
 <!-- diagram from video at 01:00 -->
-*(on screen at 01:00: the same mock-up; the output panel now shows the response in the form of the page block under "The Problem with Default Responses" below: a header line, an opening json code-fence line, the JSON, a closing fence line and a commentary sentence. A little later the narrator selects only the JSON lines with the mouse. The lines that differ from the page block)*
+*(on screen at 01:00: the same mock-up; the output panel now shows a header line, a json code block and a commentary sentence around the rule. A little later the narrator selects only the JSON lines with the mouse)*
 
-```text
+````text
 # EventBridge Rule
+```json
+{
+"source": ["aws.ec2"],
+"detail-type": ["EC2 Instance State-change Notification"],
+"detail": {
 "state": ["running", "stopped"]
-This rule captures EC2 instance state changes when instances start running or stop.
+}
+}
 ```
+This rule captures EC2 instance state changes when instances start running or stop.
+````
 
 We're still generating the rule, but now it also has this header up top and this commentary footer down at the bottom.
 
@@ -206,7 +214,7 @@ Here's what happens when Claude processes your request:
 2. It sees the prefilled assistant message and assumes it already started writing the JSON markdown block
 3. Claude thinks "Oh, I've already started the JSON part, so I just need to write the actual JSON content"
 4. It generates the JSON content
-5. When Claude tries to close the markdown block with `````, it hits the stop sequence and generation stops immediately
+5. When Claude tries to close the markdown block with ```` ``` ````, it hits the stop sequence and generation stops immediately
 
 The result is that you get everything between the prefilled start and the stop sequence - exactly the content you wanted.
 

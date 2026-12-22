@@ -172,7 +172,7 @@ Follow these steps:
 5. Review customer feedback
 ```
 
-In this scenario, we might want to force Claude to consider some extra viewpoints or extra pieces of data that it might not otherwise immediately consider. All right, so now that we've got a better idea of what it really means to be specific and this idea of adding guidelines or steps as the situation warrants, Let's take another break right here and then move on to our next prompt engineering topic in just a moment.
+In this scenario, we might want to force Claude to consider some extra viewpoints or extra pieces of data that it might not otherwise immediately consider.
 
 <!-- visual at 05:03 skipped: transition back through the earlier slides "Guideline Types" and "Be specific", same content as above -->
 
@@ -231,8 +231,6 @@ Guidelines:
 5. List all portion sizes in grams
 6. Keep budget-friendly if mentioned
 ```
-
-
 
 When tested against a baseline prompt without guidelines, this approach improved the evaluation score from 3.92 to 7.86 - more than doubling the quality.
 

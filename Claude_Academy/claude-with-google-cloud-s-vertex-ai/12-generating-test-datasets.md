@@ -9,14 +9,31 @@ We're going to be writing out a prompt and then writing out some code to evaluat
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart LR
-    S1["Draft a Prompt"] --> S2["Create an<br/>Eval Dataset"] --> S3["Feed Through<br/>Claude"] --> S4 --> S5
+    subgraph S1["Draft a Prompt"]
+        P["prompt = f#quot;#quot;#quot;<br/>Please answer the user's question:<br/>{question}<br/>#quot;#quot;#quot;"]
+    end
+    subgraph S2["Create an Eval Dataset"]
+        Q0["Question"]
+        Q1["What's 2+2?"]
+        Q2["How do I make oatmeal?"]
+        Q3["How far away is the Moon?"]
+    end
+    subgraph S3["Feed Through Claude"]
+        R0["Responses"]
+        R1["2 + 2 = 4"]
+        R2["Add hot water to dry oatmeal."]
+        R3["The Moon is about 384,400 KM away."]
+    end
     subgraph S4["Feed Through a Grader"]
         G["Grader"] --> AV["7.66<br/>Averaged<br/>scores"]
     end
     subgraph S5["Change Prompt and Repeat"]
         P2["prompt = f#quot;#quot;#quot;<br/>Please answer the user's<br/>question:<br/>{question}<br/>Answer the question with<br/>ample detail<br/>#quot;#quot;#quot;"]
     end
+    S1 ~~~ S2 ~~~ S3 ~~~ S4 ~~~ S5
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 So let's first focus on making a prompt. The goal of our prompt is to help users in writing out some code specific for AWS use cases.
 
@@ -68,7 +85,35 @@ Let's go back over to Jupiter. We're going to open up our notebook and we're goi
 Back over here, I've created a new notebook as a lot of the same code that we've been working on throughout the course. So I'm creating a client inside the top cell and also loading some environment variables. And then I create those same three helper functions that we've been developing.
 
 <!-- diagram from video at 01:56 -->
-*(on screen at 01:56: VS Code, notebook `001_prompt_evals.ipynb`: a collapsed first cell "# Load env variables and create client", then a cell that starts with the comment "# Helper functions" and holds the three helpers of the page block "def add_user_message(messages, text): …" below; on screen the last line of chat reads "return message.content[0].text". The middle of the cell is scrolled past too fast to compare line by line)*
+*(on screen at 01:56: VS Code, notebook `001_prompt_evals.ipynb`: a collapsed first cell "# Load env variables and create client", then a cell that starts with the comment "# Helper functions" and holds the three helpers)*
+
+```python
+# Helper functions
+def add_user_message(messages, text):
+    user_message = {"role": "user", "content": text}
+    messages.append(user_message)
+
+
+def add_assistant_message(messages, text):
+    assistant_message = {"role": "assistant", "content": text}
+    messages.append(assistant_message)
+
+
+def chat(messages, system=None, temperature=1.0, stop_sequences=[]):
+    params = {
+        "model": model,
+        "max_tokens": 1000,
+        "messages": messages,
+        "temperature": temperature,
+        "stop_sequences": stop_sequences,
+    }
+
+    if system:
+        params["system"] = system
+
+    message = client.messages.create(**params)
+    return message.content[0].text
+```
 
 Then a little bit lower, I've defined a function called generate data set.
 

@@ -242,7 +242,7 @@ So, we can run our eval down here at the very bottom. Now, before we run our eva
 
 It's going to be a string. This string is going to be used during the model grading process. This extra criteria thing just allows you and I as developers to put in some extra criteria that the model should consider whenever it's doing some grading. So, I'm going to say specifically to make sure that the output should include a daily caloric total, a macro nutrient breakdown, and meals with exact foods, portions, and timing.
 
-<!-- visual at 09:18 skipped: code illustration, the `results = evaluator.run_evaluation(...)` cell with the `extra_criteria` string he typed: same code as the page block under "Adding Evaluation Criteria" below -->
+<!-- visual at 09:18 skipped: code illustration, the `results = evaluator.run_evaluation(...)` cell with the `extra_criteria` string he typed: same code as the page block under "Running the Evaluation" below -->
 
 Again, this is just going to add in a little bit of extra validation or a little bit of extra grading criteria. Alright, so now, let's run our evaluation for the first version of our prompt and see how we're doing. Alright, we get a absolutely terrible score. I get a 2.32.
 

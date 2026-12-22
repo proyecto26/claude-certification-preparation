@@ -55,7 +55,11 @@ So if someone asks for a topic that we categorize as being educational in nature
 So let me show you what this entire flow would look like in practice.
 
 <!-- diagram from video at 02:04 -->
-*(on screen at 02:04: sequence diagram: an arrow from "Server" to "Claude" carries a "User Message" whose text is the same prompt as the page block "Categorize the topic of a video into one of the listed categories" below; an arrow from "Claude" back to "Server" carries an "Assistant Message" with the single word "Educational" in bold)*
+```mermaid
+flowchart LR
+    S["Server"] -->|"User Message<br/>Categorize the topic of a video into one of the listed categories:<br/>&lt;topic&gt;Python functions&lt;/topic&gt;<br/><br/>&lt;categories&gt;<br/>- Educational<br/>- Entertainment<br/>- Comedy<br/>- Personal vlog<br/>- Reviews<br/>- Storytelling<br/>&lt;/categories&gt;"| C["Claude"]
+    C -->|"Assistant Message<br/>Educational"| S
+```
 
 We would initially send a request off to Claude that contained just the topic that the user had entered, maybe something like Python functions, and ask Claude to categorize this topic into one of our different categories that we just came up with. In this scenario, Python functions might be most closely related to the category of educational. So then we would take this response from Claude and then make a follow-up request asking Claude to write a script that has some clear, engaging information about Python functions that has thought provoking examples.
 

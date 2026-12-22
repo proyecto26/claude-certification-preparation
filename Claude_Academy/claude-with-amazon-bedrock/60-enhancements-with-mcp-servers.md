@@ -4,8 +4,6 @@
 
 ### Video: Adding MCP servers to Claude Code
 
-In this video, I want to show you one of the most interesting aspects of Claude Code.
-
 <!-- diagram from video at 00:00 -->
 *(on screen at 00:00: VS Code window "app", no file open; the terminal panel shows a running Claude Code session with an empty prompt box and "? for shortcuts")*
 

@@ -105,7 +105,7 @@ flowchart LR
     subgraph CODE["client.messages.create("]
         C1["model=model,"]
         C2["max_tokens=1000,"]
-        C3["messages=[<br/># List of messages to send<br/>]"]
+        C3["messages=[<br/># List of messages to send<br/>]<br/>)"]
     end
     N1 --- C1
     N2 --- C2

@@ -96,7 +96,7 @@ This technique works by:
 
 When Claude receives your request, it sees the prefilled assistant message and assumes it already started writing the JSON code block. Instead of adding its own header and opening delimiter, Claude jumps straight to generating the actual JSON content.
 
-When Claude finishes the JSON and naturally wants to close the markdown code block with ````, the stop sequence immediately halts generation and returns the response. You get just the JSON content with no extra formatting.
+When Claude finishes the JSON and naturally wants to close the markdown code block with ```` ``` ````, the stop sequence immediately halts generation and returns the response. You get just the JSON content with no extra formatting.
 
 ### Processing the Results
 

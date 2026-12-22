@@ -4,7 +4,7 @@
 
 ### Video: Introducing Retrieval Augmented Generation
 
-In this video in particular, I want to give you a really solid idea of what RAG is all about. To help you understand RAG, we're going to walk through a very quick example.
+To help you understand RAG, we're going to walk through a very quick example.
 
 <!-- visual at 00:00 skipped: title card "Retrieval Augmented Generation (RAG)" on a dark background, on screen for the first 16 seconds -->
 
@@ -44,7 +44,7 @@ So we need to solve a very fundamental issue here. How do we get some informatio
 flowchart LR
     T["Option 1: Include the contents of the document in a prompt<br/>Extract all of the text from the document, and include it in a prompt with a question about the content"]
     D["Corporation<br/>Annual Financial Report - Fiscal Year 2024"]
-    D --> P["Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>{financial_document}<br/>#lt;/financial_document#gt;"]
+    D --> P["#quot;#quot;#quot;<br/>Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>{financial_document}<br/>#lt;/financial_document#gt;<br/>#quot;#quot;#quot;"]
 ```
 
 So we might ask CLAUDE to answer a user's question. We'll then put in the user question and then take all the text out of the document and put it into the prompt as well. Now, this is perhaps not the best solution. It might work.
@@ -96,7 +96,7 @@ flowchart LR
         C5["Key Performance Indicators"]
         C6["Market Data"]
     end
-    Q --> P["Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>{financial_document}<br/>#lt;/financial_document#gt;"]
+    Q --> P["#quot;#quot;#quot;<br/>Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>{financial_document}<br/>#lt;/financial_document#gt;<br/>#quot;#quot;#quot;"]
     C --> P
 ```
 
@@ -114,7 +114,7 @@ flowchart LR
         C5["Key Performance Indicators"]
         C6["Market Data"]
     end
-    Q --> P["Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>Risk Factors<br/>#lt;/financial_document#gt;"]
+    Q --> P["#quot;#quot;#quot;<br/>Answer the user's question about the financial document.<br/><br/>#lt;user_question#gt;<br/>{user_question}<br/>#lt;/user_question#gt;<br/><br/>#lt;financial_document#gt;<br/>Risk Factors<br/>#lt;/financial_document#gt;<br/>#quot;#quot;#quot;"]
     C --> P
 ```
 
@@ -167,7 +167,7 @@ It is retrieval augmented generation. As we just discussed, RAG has many big ups
 
 It requires a pre-processing step. We also have to figure out some kind of searching mechanism to find those relevant chunks. We have to chunk documents. All in all, there's just a lot more work than option number one.
 
-So whenever we are considering implementing RAG inside of an application, we really have to analyze all these different steps and figure out whether or not it is right for our particular use case. All right, so now that we have kind of a very, very high level understanding of what RAG is all about, let's start to take a look at the actual implementation of this process in just a moment.
+So whenever we are considering implementing RAG inside of an application, we really have to analyze all these different steps and figure out whether or not it is right for our particular use case.
 
 ### Lesson notes
 

@@ -22,7 +22,7 @@ Whenever we write out these tool functions, there are a couple of best practices
 
 So in the case of this get weather example on the right hand side, if we get a empty location, so just an empty string, well, that's probably a mistake. We can't really get weather for a unknown location, so we might want to immediately raise an error and just say, sorry, but the location can't be empty. In our particular case with the get current date time function, we could just validate the date format input to make sure that it is a string. But beyond that, technically, we could put in any string here and everything's going to work out okay.
 
-And there are scenarios where you would want to allow strings like this. So I would be a little bit hesitant to try to strictly validate the input string in this particular case. Well, we've got our first tool function put together. Let's come back in just a moment and understand how to write out a JSON schema spec to describe this tool function.
+And there are scenarios where you would want to allow strings like this. So I would be a little bit hesitant to try to strictly validate the input string in this particular case. Well, we've got our first tool function put together.
 
 ### Lesson notes
 

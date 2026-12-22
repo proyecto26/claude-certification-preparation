@@ -38,7 +38,7 @@ Then I'm going to run this. And we'll take a moment or two to run, because we ar
 
 All right. So inside of here, we can see there's a lot of stuff coming out, but noticeably, we have a definition right around here of what quantum computing actually is. So inside of this message variable that we got back, our text is kind of deeply nested. We very often want to get just the text that claude has generated, and very often, we don't really care about any of these other properties that are contained inside this thing.
 
-So to access just the generated text, we would write out message dot content, zero dot text, like so. And if I run that cell again, now I'll see just the generated text and nothing else. Yes.
+So to access just the generated text, we would write out message dot content, zero dot text, like so. And if I run that cell again, now I'll see just the generated text and nothing else.
 
 ### Lesson notes
 

@@ -52,7 +52,7 @@ And that's it. All right. So just like that, we have put together two tool imple
 
 Defining tools with this MCP Python SDK is a lot easier than writing out the schema definition manually. Now that we've got both tools put together, I'm going to delete the to do right there. Okay. So this is a good start.
 
-We have put together our MCP server and we've implemented two tools inside of it. Okay.
+We have put together our MCP server and we've implemented two tools inside of it.
 
 ### Lesson notes
 

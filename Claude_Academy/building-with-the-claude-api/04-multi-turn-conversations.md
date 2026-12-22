@@ -81,8 +81,7 @@ flowchart LR
     end
     CL["Claude"]
     MR --> CL
-    CL --> A1["assistant<br/>Quantum computing<br/>is a method..."]
-    A1 --> MR
+    CL -->|"assistant<br/>Quantum computing<br/>is a method..."| MR
 ```
 
 I then get back a response that is exactly what I would expect. CLAUDE gives me back a one-sentence definition of quantum computing. Then I make a second request, where I have only one message inside the body, and the only message is asking CLAUDE to write another sentence.
@@ -95,8 +94,7 @@ flowchart LR
     end
     CL["Claude"]
     MR --> CL
-    CL --> A1["assistant<br/>???"]
-    A1 --> MR
+    CL -->|"assistant<br/>???"| MR
 ```
 
 When I send this in, CLAUDE has no memory of any past conversation or any previous messages that I exchanged with it. So CLAUDE is just going to do the best it can to fulfill my request. It's going to write out some sentence, but it definitely is probably not going to be about quantum computing. So now let me show you what we need to do to fix this problem.
@@ -148,8 +146,7 @@ flowchart LR
     end
     CL["Claude"]
     MR --> CL
-    CL --> A2["assistant<br/>The applications of<br/>quantum computing..."]
-    A2 --> MR
+    CL -->|"assistant<br/>The applications of<br/>quantum computing..."| MR
 ```
 
 Hopefully a one-sentence follow-up that's going to extend its previous answer a little bit more.

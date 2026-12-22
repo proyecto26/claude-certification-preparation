@@ -17,7 +17,12 @@ flowchart LR
         I3["you"]
         I4["think"]
     end
-    NET[" "]
+    G1["○ ○ ○"]
+    G2["○ ○ ○"]
+    G3["○ ○ ○"]
+    G4["○ ○ ○"]
+    H1["○ ○ ○ ○ ○ ○"]
+    H2["○ ○ ○ ○ ○ ○"]
     subgraph SP["Selection probability"]
         P1["about 0.3"]
         P2["would 0.2"]
@@ -28,10 +33,20 @@ flowchart LR
         P7["we 0.05"]
     end
     NT["Next Token"]
-    IN --- NET
-    NET --- SP
+    I1 --- G1
+    I2 --- G2
+    I3 --- G3
+    I4 --- G4
+    G1 --- H1
+    G2 --- H1
+    G3 --- H1
+    G4 --- H1
+    H1 --- H2
+    H2 --- SP
     SP --- NT
 ```
+
+*(on screen: a small neural network; each word is joined by a brace to three circles, many thin lines run from these twelve circles through two columns of six circles to seven circles, one beside each token on the right, and the box "Next Token" is still empty; the diagram above joins the groups of circles, not every circle; a small arrow points from the heading "Selection probability" down to the numbers)*
 
 Remember, we feed some amount of text into Claude, like the words, what do you think? Claude is then going to tokenize this text, or break it up into smaller chunks. Claude is then going to go through a prediction phase, where it decides what possible words could come next, and assign a probability to each of those different options. Finally, in the sampling phase, a token is actually chosen based upon these probabilities. So in this diagram I have on the screen, given inputs of what do you think, possible next tokens might be about, would, of, and so on. Everything you see here on the right-hand side. Each of these gets assigned a probability. And then maybe in this case, Claude settles on about, as being the best possible next token.
 

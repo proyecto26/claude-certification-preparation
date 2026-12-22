@@ -4,6 +4,8 @@
 
 ### Video: Defining resources
 
+To help you understand resources, we're going to be implementing another feature inside of our project.
+
 <!-- diagram from video at 00:00 -->
 ```mermaid
 flowchart LR
@@ -28,7 +30,7 @@ flowchart LR
     class R1,P1,R2,P2 orange
 ```
 
-To help you understand resources, we're going to be implementing another feature inside of our project.
+Here's what we're going to add in. I want to allow a user to mention a document by putting in an at symbol and then the name of a document. Whenever they do so, I want to automatically fetch the contents of that document and insert it into the prompt that we send off to Claude.
 
 <!-- diagram from video at 00:09 -->
 *(on screen at 00:09: slide "Next Feature": Users can “mention” a document by writing out “@doc_name”; Typing “@” should show a list of all the available documents; When a document is mentioned, its contents should be automatically injected into the prompt. Terminal mock-up:)*
@@ -43,8 +45,6 @@ of @
     plan.md         Resource
     spec.md         Resource
 ```
-
-Here's what we're going to add in. I want to allow a user to mention a document by putting in an at symbol and then the name of a document. Whenever they do so, I want to automatically fetch the contents of that document and insert it into the prompt that we send off to Claude.
 
 So in total, there's going to be kind of two aspects to this feature. Whenever a user types out the at symbol inside of a message, we're going to automatically show a list of all the different documents that they can mention inside of a little autocomplete window. Then whenever a user submits a message with a mention inside of it, we're going to automatically get the contents of that document and insert it into the prompt that we send off to Claude.
 

@@ -22,12 +22,9 @@ Instead, on Vertex, we're going to use a slightly different model, one dedicated
 
 To access this model, we need to make use of the Vertex SDK. You can install this by running pip install google-genai. We'll then create a client specifically to access this particular model. You'll need to fill in your project ID right there.
 
-To actually make an embedding, I've put together a helper function for us called generate embedding. This is going to take in some amount of text, pass it through the model, and then return our embeddings. To test this thing out, I've got a little bit of code down here that's going to load up our report.ind file, chunk it by section, and then just pass the first chunk into that helper function. So I'm going to run this now, and we'll see what we get back in return.
+To actually make an embedding, I've put together a helper function for us called generate embedding. This is going to take in some amount of text, pass it through the model, and then return our embeddings. To test this thing out, I've got a little bit of code down here that's going to load up our report.md file, chunk it by section, and then just pass the first chunk into that helper function. So I'm going to run this now, and we'll see what we get back in return.
 
 In our response, we get our big list of embeddings back. So as you can see, generation of embeddings is not particularly hard. It's really understanding how we actually use them.
-
-here.
-
 ### Lesson notes
 
 The notebooks for this course aren't available here.

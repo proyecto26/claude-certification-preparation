@@ -159,7 +159,7 @@ def run_conversation(messages):
 
 Next, all I have to do is go up a little bit here to the Run tool function. So this is the function where we're going to get a tool name and some arguments. All we have to do is find the appropriate tool function to call, call it, and return the result. So adding into this thing is really easy.
 
-We'll just add in an LF case. So we'll check and see if the tool name is Add Duration to Date Time. And if it is, we'll return a call to Add Duration to Date Time and star, star, tool, input. I'll then repeat that for the other tool.
+We'll just add in an elif case. So we'll check and see if the tool name is Add Duration to Date Time. And if it is, we'll return a call to Add Duration to Date Time and star, star, tool, input. I'll then repeat that for the other tool.
 
 So the tool name is Set Reminder, return Set Reminder with tool input. And that's it.
 

@@ -11,7 +11,7 @@ On to the very last step. We are going to take that list of tool result parts th
 flowchart LR
     subgraph STEPS[" "]
         direction LR
-        S1["Write a tool function"] --> S2["Write a JSON Schema"] --> S3["Call Claude with JSON Schema"] --> S4["Run Tool"] --> S5["Add Tool Result and call Claude again"]
+        S1["Write a tool function"] ~~~ S2["Write a JSON Schema"] ~~~ S3["Call Claude with JSON Schema"] ~~~ S4["Run Tool"] ~~~ S5["Add Tool Result and call Claude again"]
     end
     subgraph OS["Our Server"]
         R["We run code to get that extra data"]
@@ -24,6 +24,8 @@ flowchart LR
     end
     R --> C["Claude"]
 ```
+
+*(on screen: the steps are chevrons in this order; there are no arrows between them)*
 
 So let's go back over to our notebooks and test this out really quickly. First, I'm going to scroll up to the cell right above.
 

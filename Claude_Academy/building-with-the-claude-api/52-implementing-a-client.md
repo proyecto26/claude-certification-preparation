@@ -805,8 +805,6 @@ We are told that the report is something about a 20 meter condenser tower.
 
 All right. So at this point, we have added in some functionality around our client. Remember, the client is what allows us to access some functionality that is implemented inside of the MCP server. At this point in time, we have been able to list out some tools that are created by the server and execute a tool that has been implemented by the server.
 
-Okay.
-
 ### Lesson notes
 
 Now that we have our MCP server working, it's time to build the client side. The client is what allows our application to communicate with the MCP server and access its functionality.

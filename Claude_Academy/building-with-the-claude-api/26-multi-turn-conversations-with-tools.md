@@ -83,10 +83,12 @@ However, we are going to have to do a little bit of work. We're going to have to
 ```mermaid
 flowchart TD
     T["Tool Use Improvements"]
-    A["Ensure ‘add_user_message’ and ‘add_assistant_message’ can handle multiple message blocks"] --> B["Allow ‘chat’ to receive a list of tools. Also, return the full generated message, not text"]
-    B --> C["Add a ‘text_from_message’ function to extract all text from text blocks from a message"]
-    C --> D["Add support for multiple tool calls in a conversation"]
+    A["Ensure ‘add_user_message’ and ‘add_assistant_message’ can handle multiple message blocks"] ~~~ B["Allow ‘chat’ to receive a list of tools. Also, return the full generated message, not text"]
+    B ~~~ C["Add a ‘text_from_message’ function to extract all text from text blocks from a message"]
+    C ~~~ D["Add support for multiple tool calls in a conversation"]
 ```
+
+*(on screen: the steps are stacked boxes with one arrow running down beside them, first to last; there are no arrows between consecutive boxes)*
 
 In step one, we are going to upgrade our add user message and add assistant message helper functions so that they can better deal with multiple message blocks.
 

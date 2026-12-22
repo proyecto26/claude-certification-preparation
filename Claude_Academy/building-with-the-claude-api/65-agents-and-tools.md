@@ -77,6 +77,7 @@ And that is that the set of tools that we provide to an agent need to be reasona
 <!-- diagram from video at 02:34 -->
 ```mermaid
 flowchart LR
+    HD["Tools should be abstract"]
     subgraph H["Tools available to Claude Code"]
         direction TB
         T1["Bash<br/>Run commands"]

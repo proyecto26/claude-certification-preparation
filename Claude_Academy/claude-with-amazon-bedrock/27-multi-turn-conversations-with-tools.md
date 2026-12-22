@@ -149,7 +149,7 @@ This is a basic addition operation where we add the number 1 to itself, resultin
 
 All right. So this is excellent.
 
-The last thing we really have to do to finish up this section is go through adding in multiple tools. Because right now we just have one, just adds in the current time, not super useful. So we're going to add in those last little pieces in just a moment.
+The last thing we really have to do to finish up this section is go through adding in multiple tools. Because right now we just have one, just adds in the current time, not super useful.
 
 ### Lesson notes
 

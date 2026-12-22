@@ -54,8 +54,6 @@ I'll then restart Claude code. I'll then run the merge work tree command, and I'
 
 When everything is merged in, I can then ask Claude to clean up all these different work trees that have been created. And that's it. So I have now implemented four separate features entirely in parallel through the use of Git work trees. This is clearly a really big productivity increase, and it scales up to as many different instances as I feel like I can manage at a single time as an engineer.
 
-here.
-
 ### Lesson notes
 
 Running multiple instances of Claude Code in parallel is one of the biggest productivity gains you can achieve. Since Claude is lightweight, you can easily spin up several copies, assign each a different task, and have them work simultaneously. This effectively gives you a team of virtual software engineers working on your project.

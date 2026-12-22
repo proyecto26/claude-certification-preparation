@@ -72,7 +72,7 @@ flowchart LR
         SDK["Anthropic<br/>SDK"]
     end
     API["Anthropic<br/>API"]
-    SDK --> API
+    SRV --> API
 ```
 
 Usually, you'll make this request through one of the SDKs that Anthropic has published. There are official SDK implementations for Python, TypeScript, JavaScript, Go, and Ruby. Now, you don't have to use an SDK if you don't want to.
@@ -151,6 +151,8 @@ flowchart TB
     T4 --> E4
     T5 --> E5
     E --- TK
+    REQ["Request"] --> API
+    API --> RES["Response"]
 ```
 
 An embedding is a long list of numbers, and you can think of these lists as being like a number-based definition of a given word. Now, an interesting aspect of written language is that a single word can have many possible meanings, and it is only the word's position in a sentence and presence of other words around it that narrows the definition down to one particular meaning. For example, quantum is a word that has many different definitions, and when we see this word, we don't really know what it means until we see other words around it.
@@ -191,6 +193,8 @@ flowchart TB
     E3 --- E4
     E4 --- E5
     C --- EM
+    REQ["Request"] --> API
+    API --> RES["Response"]
 ```
 
 In contextualization, each embedding is adjusted based upon other embeddings around it. This process helps highlight the meaning of each embedding that makes the most sense given its neighbors.
@@ -221,6 +225,8 @@ flowchart TB
     OL --- P5["10%<br/>This"]
     OL --- P6["8%<br/>To"]
     G --- EM
+    REQ["Request"] --> API
+    API --> RES["Response"]
 ```
 
 Now, the model doesn't automatically pick the highest probability.
@@ -228,7 +234,7 @@ Now, the model doesn't automatically pick the highest probability.
 Instead, it uses a mix of probability and randomness to select words, which helps create more natural and varied responses. The selected word is then added on to the end of our list of embeddings, and the entire process repeats itself all over.
 
 <!-- diagram from video at 03:53 -->
-*(on screen at 03:53: the same Generation diagram one step later. A sixth column of numbers labelled "Quantum" is added to the right of the five embeddings, the arrow into "Output Layer" now starts at that column, and "Output Layer" shows six new boxes; "19% scientists" is bold, the other five are greyed)*
+*(on screen at 03:53: the same Generation diagram one step later. A sixth column of numbers labelled "Quantum", with the same numbers as the fifth, is added to the right of the five embeddings, the arrow into "Output Layer" now starts at that column, and "Output Layer" shows six new boxes; "19% scientists" is bold, the other five are greyed)*
 
 | Probability | Word |
 | --- | --- |
@@ -265,6 +271,8 @@ flowchart TB
     Q3["Did we output an<br/>End of Sequence<br/>token?"]
     O8 --- Q3
     G --- OT
+    REQ["Request"] --> API
+    API --> RES["Response"]
 ```
 
 First, it will count the number of tokens it has generated and see if it is larger than the max tokens parameter that was provided with the input request.
@@ -280,7 +288,7 @@ flowchart RL
     subgraph SRV["Your Server"]
         SDK["Anthropic<br/>SDK"]
     end
-    API --> SDK
+    API --> SRV
     N1["Output text placed into an<br/>“assistant” message"]
 ```
 

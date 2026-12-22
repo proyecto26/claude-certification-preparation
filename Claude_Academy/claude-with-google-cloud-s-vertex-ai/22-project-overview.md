@@ -41,6 +41,7 @@ Secondly, Claude does not always perfectly handle time-based addition. So if I w
 <!-- diagram from video at 01:55 -->
 ```mermaid
 flowchart LR
+    HD["Tools We Need"]
     subgraph T1["Get the current date time"]
         B1["Claude needs to know<br/>the current date and<br/>time"]
     end

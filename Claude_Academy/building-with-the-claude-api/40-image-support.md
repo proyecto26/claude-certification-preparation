@@ -31,19 +31,8 @@ This is an image block.
 <!-- diagram from video at 01:06 -->
 ```mermaid
 flowchart LR
-    OS["Our Server"]
-    C["Claude"]
-    subgraph UM["User Message"]
-        IB["Image Block<br/>#lt;Raw Image Data#gt;"]
-        TB["Text Block<br/>What do you see in this image?"]
-    end
-    subgraph AM["Assistant Message"]
-        AT["Text Block<br/>I see a tall tree..."]
-    end
-    OS --> UM
-    UM --> C
-    C --> AM
-    AM --> OS
+    OS["Our Server"] -->|"User Message<br/>Image Block: #lt;Raw Image Data#gt;<br/>Text Block: What do you see in this image?"| C["Claude"]
+    C -->|"Assistant Message<br/>Text Block: I see a tall tree..."| OS
 ```
 
 We can attach multiple different image blocks inside of one single user message. Each image block is going to hold a reference to a single image. Inside this image block, we can attach either the raw image data, which is what I showed in this diagram over here on the right-hand side, or alternatively, we can provide a URL to a image that is hosted somewhere online.
@@ -73,13 +62,16 @@ The number one way to get a good results out of Claude when you are making use o
 <!-- diagram from video at 01:56 -->
 ```mermaid
 flowchart LR
+    CAP["Image has 12 marbles"] ~~~ UM
     subgraph UM["User Message"]
-        I1["Image has 12 marbles"]
+        I1["(photo of marbles)"]
         Q1["How many marbles are in this image?"]
     end
     UM --> C["Claude"]
     C --> AM["Assistant Message<br/>I count 13 marbles in this image"]
 ```
+
+*(on screen: "Image has 12 marbles" is a caption above the message, not part of it; the answer 13 is marked with a red cross)*
 
 For example, consider the conversation on the right-hand side, I put in an image with 12 marbles, I actually tested this by the way, and I asked it very simply, how many marbles are in this image? And sure enough, I got back an incorrect count of 13.
 
@@ -187,7 +179,7 @@ And this message that I'm adding in is going to have two separate blocks. It is 
 
 <!-- visual at 08:43 skipped: the slide "Image Handling" again for a moment, same illustration as at 00:05 -->
 
-And then we'll have a text block. And the text block is going to contain the actual directions that I want to feed into Collade.
+And then we'll have a text block. And the text block is going to contain the actual directions that I want to feed into Claude.
 
 So I will add in first a dictionary to represent the image block. So a type of image with a nested dictionary assigned to source that has a type of base64, a media underscore type of image slash png, and data that's going to be the image bytes, encoded as base64. Then after that dictionary, I'll add in my actual prompt.
 
@@ -246,9 +238,9 @@ stop_sequence=None, type='message', usage=Usage(cache_creation_input_tokens=0,
 cache_read_input_tokens=0, input_tokens=2041, output_tokens=273, server_tool_use=None))
 ```
 
-So I think Collade did a pretty reasonable job of evaluating all the trees around the main property and deciding that, yeah, there's probably going to be an issue here.
+So I think Claude did a pretty reasonable job of evaluating all the trees around the main property and deciding that, yeah, there's probably going to be an issue here.
 
-Before we move on, there is one last thing I want to remind you around images. Getting good results out of Collade when feeding images in all comes down to your prompting technique. Just as we examined a lot of different ways of improving your prompt when using plain text, those same techniques apply to the world of images as well. So I would really encourage you to always make sure that you put together a very well-developed and well-evaluated prompt.
+Before we move on, there is one last thing I want to remind you around images. Getting good results out of Claude when feeding images in all comes down to your prompting technique. Just as we examined a lot of different ways of improving your prompt when using plain text, those same techniques apply to the world of images as well. So I would really encourage you to always make sure that you put together a very well-developed and well-evaluated prompt.
 
 Because if you rely upon simple prompts like what I'm putting in right here, it's probably not going to work quite as well as you might expect.
 
